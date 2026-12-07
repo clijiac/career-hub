@@ -1,0 +1,16 @@
+{
+  "id": "202-happy-number",
+  "title": "202. 快乐数",
+  "lc": 202,
+  "difficulty": "E",
+  "chapter": "03 哈希表",
+  "fn": "isHappy",
+  "url": "https://leetcode.cn/problems/happy-number/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "快乐数：反复替换为各位数字平方和，最终变 1 则 true；进入循环则 false。\n\n```\nisHappy(19) → true   (1²+9²=82 → 68 → 100 → 1)\n```",
+  "solution": "/03-materials/repos/leetcode-master/problems/0202.%E5%BF%AB%E4%B9%90%E6%95%B0.md"
+}

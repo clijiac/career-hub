@@ -1,0 +1,83 @@
+{
+ "tests": [
+  {
+   "fn": "removeNthFromEnd",
+   "mode": "eq",
+   "name": "中间",
+   "args": [
+    {
+     "$list": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    2
+   ],
+   "expect": {
+    "$list_out": [
+     1,
+     2,
+     3,
+     5
+    ]
+   }
+  },
+  {
+   "fn": "removeNthFromEnd",
+   "mode": "eq",
+   "name": "删头",
+   "args": [
+    {
+     "$list": [
+      1,
+      2
+     ]
+    },
+    2
+   ],
+   "expect": {
+    "$list_out": [
+     2
+    ]
+   }
+  },
+  {
+   "fn": "removeNthFromEnd",
+   "mode": "eq",
+   "name": "删尾",
+   "args": [
+    {
+     "$list": [
+      1,
+      2
+     ]
+    },
+    1
+   ],
+   "expect": {
+    "$list_out": [
+     1
+    ]
+   }
+  },
+  {
+   "fn": "removeNthFromEnd",
+   "mode": "eq",
+   "name": "单",
+   "args": [
+    {
+     "$list": [
+      1
+     ]
+    },
+    1
+   ],
+   "expect": {
+    "$list_out": []
+   }
+  }
+ ]
+}

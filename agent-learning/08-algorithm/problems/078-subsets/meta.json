@@ -1,0 +1,17 @@
+{
+  "id": "078-subsets",
+  "title": "78. 子集",
+  "lc": 78,
+  "difficulty": "M",
+  "chapter": "08 回溯",
+  "fn": "subsets",
+  "url": "https://leetcode.cn/problems/subsets/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "返回 `nums` 的所有子集（含空集，顺序任意，元素互不相同）。",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0078.%E5%AD%90%E9%9B%86.md"
+}

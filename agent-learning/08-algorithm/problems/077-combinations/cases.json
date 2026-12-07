@@ -1,0 +1,69 @@
+{
+ "tests": [
+  {
+   "fn": "combine",
+   "name": "4选2",
+   "mode": "unordered",
+   "args": [
+    4,
+    2
+   ],
+   "expect": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  },
+  {
+   "fn": "combine",
+   "name": "3选3",
+   "mode": "unordered",
+   "args": [
+    3,
+    3
+   ],
+   "expect": [
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  },
+  {
+   "fn": "combine",
+   "name": "1选1",
+   "mode": "unordered",
+   "args": [
+    1,
+    1
+   ],
+   "expect": [
+    [
+     1
+    ]
+   ]
+  }
+ ]
+}

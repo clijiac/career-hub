@@ -1,0 +1,80 @@
+{
+ "tests": [
+  {
+   "fn": "search",
+   "mode": "eq",
+   "name": "基本",
+   "args": [
+    [
+     -1,
+     0,
+     3,
+     5,
+     9,
+     12
+    ],
+    9
+   ],
+   "expect": 4
+  },
+  {
+   "fn": "search",
+   "mode": "eq",
+   "name": "不存在",
+   "args": [
+    [
+     -1,
+     0,
+     3,
+     5,
+     9,
+     12
+    ],
+    2
+   ],
+   "expect": -1
+  },
+  {
+   "fn": "search",
+   "mode": "eq",
+   "name": "单元素中",
+   "args": [
+    [
+     5
+    ],
+    5
+   ],
+   "expect": 0
+  },
+  {
+   "fn": "search",
+   "mode": "eq",
+   "name": "头部",
+   "args": [
+    [
+     1,
+     3,
+     5,
+     7
+    ],
+    1
+   ],
+   "expect": 0
+  },
+  {
+   "fn": "search",
+   "mode": "eq",
+   "name": "尾部",
+   "args": [
+    [
+     1,
+     3,
+     5,
+     7
+    ],
+    7
+   ],
+   "expect": 3
+  }
+ ]
+}

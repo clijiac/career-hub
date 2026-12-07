@@ -1,0 +1,90 @@
+{
+ "tests": [
+  {
+   "fn": "removeElements",
+   "mode": "eq",
+   "name": "基本",
+   "args": [
+    {
+     "$list": [
+      1,
+      2,
+      6,
+      3,
+      4,
+      5,
+      6
+     ]
+    },
+    6
+   ],
+   "expect": {
+    "$list_out": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  },
+  {
+   "fn": "removeElements",
+   "mode": "eq",
+   "name": "删头",
+   "args": [
+    {
+     "$list": [
+      6,
+      6,
+      1
+     ]
+    },
+    6
+   ],
+   "expect": {
+    "$list_out": [
+     1
+    ]
+   }
+  },
+  {
+   "fn": "removeElements",
+   "mode": "eq",
+   "name": "全删",
+   "args": [
+    {
+     "$list": [
+      7,
+      7,
+      7
+     ]
+    },
+    7
+   ],
+   "expect": {
+    "$list_out": []
+   }
+  },
+  {
+   "fn": "removeElements",
+   "mode": "eq",
+   "name": "不删",
+   "args": [
+    {
+     "$list": [
+      1,
+      2
+     ]
+    },
+    3
+   ],
+   "expect": {
+    "$list_out": [
+     1,
+     2
+    ]
+   }
+  }
+ ]
+}

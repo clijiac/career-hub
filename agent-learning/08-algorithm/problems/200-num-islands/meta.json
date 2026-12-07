@@ -1,0 +1,17 @@
+{
+  "id": "200-num-islands",
+  "title": "200. 岛屿数量",
+  "lc": 200,
+  "difficulty": "M",
+  "chapter": "11 单调栈与图论",
+  "fn": "numIslands",
+  "url": "https://leetcode.cn/problems/num-islands/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "`grid` 中 '1' 是陆地 '0' 是水，四方向连通的陆地算一个岛，求岛屿数量。\n\n```\n[[\"1\",\"1\",\"0\"],[\"1\",\"0\",\"0\"],[\"0\",\"0\",\"1\"]] → 2\n```\n\nDFS/BFS 沉岛：遇到 '1' 计数+1 并把整块陆地标成 '0'。",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0200.%E5%B2%9B%E5%B1%BF%E6%95%B0%E9%87%8F.%E6%B7%B1%E6%90%9C%E7%89%88.md"
+}

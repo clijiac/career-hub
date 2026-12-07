@@ -1,0 +1,57 @@
+{
+ "tests": [
+  {
+   "fn": "coinChange",
+   "mode": "eq",
+   "name": "基本",
+   "args": [
+    [
+     1,
+     2,
+     5
+    ],
+    11
+   ],
+   "expect": 3
+  },
+  {
+   "fn": "coinChange",
+   "mode": "eq",
+   "name": "凑不出",
+   "args": [
+    [
+     2
+    ],
+    3
+   ],
+   "expect": -1
+  },
+  {
+   "fn": "coinChange",
+   "mode": "eq",
+   "name": "零",
+   "args": [
+    [
+     1
+    ],
+    0
+   ],
+   "expect": 0
+  },
+  {
+   "fn": "coinChange",
+   "mode": "eq",
+   "name": "大面额",
+   "args": [
+    [
+     1,
+     5,
+     10,
+     25
+    ],
+    30
+   ],
+   "expect": 2
+  }
+ ]
+}

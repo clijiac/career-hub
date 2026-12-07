@@ -1,0 +1,44 @@
+{
+ "tests": [
+  {
+   "fn": "isAnagram",
+   "mode": "eq",
+   "name": "是",
+   "args": [
+    "anagram",
+    "nagaram"
+   ],
+   "expect": true
+  },
+  {
+   "fn": "isAnagram",
+   "mode": "eq",
+   "name": "否",
+   "args": [
+    "rat",
+    "car"
+   ],
+   "expect": false
+  },
+  {
+   "fn": "isAnagram",
+   "mode": "eq",
+   "name": "长不同",
+   "args": [
+    "ab",
+    "aab"
+   ],
+   "expect": false
+  },
+  {
+   "fn": "isAnagram",
+   "mode": "eq",
+   "name": "频次差",
+   "args": [
+    "aacc",
+    "ccac"
+   ],
+   "expect": false
+  }
+ ]
+}

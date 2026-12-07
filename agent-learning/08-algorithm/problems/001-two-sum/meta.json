@@ -1,0 +1,17 @@
+{
+  "id": "001-two-sum",
+  "title": "1. 两数之和",
+  "lc": 1,
+  "difficulty": "E",
+  "chapter": "03 哈希表",
+  "fn": "twoSum",
+  "url": "https://leetcode.cn/problems/two-sum/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "返回 `nums` 中和为 `target` 的两个下标（顺序任意，恰有一解，不能复用同元素）。\n\n```\n输入: nums = [2,7,11,15], target = 9 → 输出: [0,1]\n```",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0001.%E4%B8%A4%E6%95%B0%E4%B9%8B%E5%92%8C.md"
+}

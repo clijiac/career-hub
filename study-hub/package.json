@@ -1,0 +1,19 @@
+{
+  "name": "study-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "学习站 + 岗位监控一体服务（Flask 托管，IIS 双入口）",
+  "scripts": {
+    "css": "tailwindcss -i styles/app.css -o site/assets/app.css --minify",
+    "dev:web": "npm --prefix web run dev",
+    "build:web": "npm --prefix web run build",
+    "check": "python -m app.learn check",
+    "serve": "python server.py",
+    "collect": "python watch.py",
+    "login": "python -m app.jobs.browser_fetch --login"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "id": "203-remove-linked-elements",
+  "title": "203. 移除链表元素",
+  "lc": 203,
+  "difficulty": "E",
+  "chapter": "02 链表",
+  "fn": "removeElements",
+  "url": "https://leetcode.cn/problems/remove-linked-elements/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "删除链表中所有值等于 `val` 的节点，返回新头。\n\n```\n输入: 1->2->6->3->6, val=6 → 输出: 1->2->3\n```\n\n提示：虚拟头节点。",
+  "solution": "/03-materials/repos/leetcode-master/problems/0203.%E7%A7%BB%E9%99%A4%E9%93%BE%E8%A1%A8%E5%85%83%E7%B4%A0.md"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "206-reverse-linked-list",
+  "title": "206. 反转链表",
+  "lc": 206,
+  "difficulty": "E",
+  "chapter": "02 链表",
+  "fn": "reverseList",
+  "url": "https://leetcode.cn/problems/reverse-linked-list/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "反转单链表，返回新头节点。\n\n```\n输入: 1 -> 2 -> 3 -> 4 -> 5 → 输出: 5 -> 4 -> 3 -> 2 -> 1\n```\n\n`ListNode` 类已预置（Python `from lc_common import ListNode`；JS/TS 直接可用）。",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0206.%E7%BF%BB%E8%BD%AC%E9%93%BE%E8%A1%A8.md"
+}

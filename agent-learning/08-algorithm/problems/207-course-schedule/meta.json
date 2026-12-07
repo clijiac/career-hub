@@ -1,0 +1,17 @@
+{
+  "id": "207-course-schedule",
+  "title": "207. 课程表",
+  "lc": 207,
+  "difficulty": "M",
+  "chapter": "11 单调栈与图论",
+  "fn": "canFinish",
+  "url": "https://leetcode.cn/problems/course-schedule/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "`prerequisites` 中 [a,b] 表示学 a 前须先学 b。判断能否完成所有课程（即图是否有环）。\n\n```\ncanFinish(2, [[1,0]]) → true    canFinish(2, [[1,0],[0,1]]) → false\n```\n\n拓扑排序（BFS 删入度）。",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0207.%E8%AF%BE%E7%A8%8B%E8%A1%A8.md"
+}

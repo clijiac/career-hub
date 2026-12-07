@@ -1,0 +1,16 @@
+{
+  "id": "112-path-sum",
+  "title": "112. 路径总和",
+  "lc": 112,
+  "difficulty": "E",
+  "chapter": "07 二叉树",
+  "fn": "hasPathSum",
+  "url": "https://leetcode.cn/problems/path-sum/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "是否存在**根到叶子**的路径，其节点值之和等于 `targetSum`。",
+  "solution": "/03-materials/repos/leetcode-master/problems/0112.%E8%B7%AF%E5%BE%84%E6%80%BB%E5%92%8C.md"
+}

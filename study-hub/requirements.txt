@@ -1,0 +1,11 @@
+# study-hub runtime dependencies (Python >= 3.12)
+flask>=3.0
+markdown-it-py>=3.0
+Pygments>=2.17
+requests>=2.31
+beautifulsoup4>=4.12
+
+# Browser collection (Boss / Liepin / LinkedIn) via DrissionPage:
+DrissionPage>=4.1.1
+# Optional LinkedIn/Indeed source:
+# python-jobspy>=1.1

@@ -1,0 +1,59 @@
+{
+ "tests": [
+  {
+   "fn": "reverseString",
+   "name": "奇长",
+   "mode": "inplace",
+   "args": [
+    [
+     "h",
+     "e",
+     "l",
+     "l",
+     "o"
+    ]
+   ],
+   "expect": {
+    "arg0": [
+     "o",
+     "l",
+     "l",
+     "e",
+     "h"
+    ]
+   }
+  },
+  {
+   "fn": "reverseString",
+   "name": "偶长",
+   "mode": "inplace",
+   "args": [
+    [
+     "a",
+     "b"
+    ]
+   ],
+   "expect": {
+    "arg0": [
+     "b",
+     "a"
+    ]
+   }
+  },
+  {
+   "fn": "reverseString",
+   "name": "单",
+   "mode": "inplace",
+   "args": [
+    [
+     "x"
+    ]
+   ],
+   "expect": {
+    "arg0": [
+     "x"
+    ]
+   }
+  }
+ ]
+}

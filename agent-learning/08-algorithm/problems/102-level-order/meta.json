@@ -1,0 +1,17 @@
+{
+  "id": "102-level-order",
+  "title": "102. 二叉树的层序遍历",
+  "lc": 102,
+  "difficulty": "M",
+  "chapter": "07 二叉树",
+  "fn": "levelOrder",
+  "url": "https://leetcode.cn/problems/level-order/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "返回层序遍历结果（每层一个数组）。\n\n```\n[3,9,20,null,null,15,7] → [[3],[9,20],[15,7]]\n```",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0102.%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84%E5%B1%82%E5%BA%8F%E9%81%8D%E5%8E%86.md"
+}

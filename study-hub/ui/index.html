@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>study-hub · 岗位监控</title>
+<link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+<div class="topbar">
+  <span class="brand">STUDY<span class="brand-dim">://</span>HUB</span>
+  <div class="tabs">
+    <button data-tab="jobs" class="on">岗位</button>
+    <button data-tab="fav">收藏</button>
+    <button data-tab="trend">趋势·短板</button>
+    <button data-tab="plat">平台</button>
+  </div>
+  <div class="top-actions">
+    <a id="learnLink" class="iconbtn wide" href="/" target="_blank" rel="noopener">学习站 ↗</a>
+    <span class="stat-wrap"><span id="collectStatus" class="mono" title="点击查看详细"></span><div id="statPop" class="stat-pop"></div></span>
+    <details id="srcPick"><summary class="iconbtn wide">来源 ▾</summary>
+      <div class="src-pop">
+        <div class="src-col">
+          <div class="src-col-h">采集源</div>
+          <div id="srcList"></div>
+        </div>
+        <div class="src-col">
+          <div class="src-col-h">上次采集</div>
+          <div id="srcHealth" class="src-health"></div>
+        </div>
+      </div>
+    </details>
+    <button id="jdAddBtn" class="iconbtn wide" title="手动录入 JD（粘贴原文，自动抽取薪资/地点/联系方式）">✏️ <span class="b-txt">录入JD</span></button>
+    <button id="collectBtn" class="iconbtn wide" title="抓取一轮">▶ <span class="b-txt">抓取一轮</span></button>
+    <button id="loginBtn" class="iconbtn wide" title="弹浏览器登录 Boss直聘/猎聘 (走本机 localagent)">🔑 <span class="b-txt">浏览器源登录</span></button>
+  </div>
+</div>
+<div class="jw-wrap">
+
+<div id="tab-jobs">
+  <div class="filters">
+    <select id="fTrack"><option value="">全部赛道</option></select>
+    <select id="fSource"><option value="">全部来源</option></select>
+    <input type="text" id="fQ" placeholder="搜索 标题/公司/JD…">
+    <input type="text" id="fCity" class="narrow" placeholder="城市">
+    <select id="fDays"><option value="0">全部时间</option><option value="1">近1天</option><option value="3">近3天</option><option value="7">近7天</option><option value="30">近30天</option></select>
+    <select id="fStatus"><option value="">全部状态</option></select>
+    <select id="fSort" title="排序"><option value="">按时间</option><option value="match">按匹配度</option></select>
+    <select id="fMin" title="CV匹配分下限"><option value="0">匹配不限</option><option value="3">匹配≥3</option><option value="4">匹配≥4</option><option value="5">仅5分</option></select>
+    <button class="iconbtn wide" id="fGo">查询</button>
+  </div>
+  <div class="total-line" id="jobsTotal"></div>
+  <div id="jobsList"></div>
+  <div class="pager">
+    <button id="pgPrev">← 上一页</button><span id="pgInfo" class="mini"></span><button id="pgNext">下一页 →</button>
+  </div>
+</div>
+
+<div id="tab-fav" hidden>
+  <div class="total-line" id="favTotal"></div>
+  <div id="favList"></div>
+  <div class="hint">收藏的岗位存在 data/watch.db 的 fav 表；备注也保存在本地。</div>
+</div>
+
+<div id="tab-trend" hidden>
+  <div class="filters">
+    <label>赛道 <select id="tTrack"><option value="">全部赛道</option></select></label>
+  </div>
+  <div class="stat-cards" id="statCards"></div>
+  <div class="sec-t">技能需求频次（命中 JD 的岗位数 · 括号内占比）</div>
+  <div id="skillBars"></div>
+  <div class="hint">右侧标注「M 编号」= 对应学习讲义模块（agent-learning/02-notes），「G 编号」= 通用复习清单（09-general）。占比高而没学的就是短板。</div>
+  <div class="sec-t">每周新岗位数（按发布日期）</div>
+  <div class="wk" id="weekChart"></div>
+  <div class="sec-t">赛道分布</div>
+  <div id="trackBars"></div>
+  <div class="sec-t">来源分布</div>
+  <div id="srcBars"></div>
+</div>
+
+<div id="tab-plat" hidden>
+  <div id="platList"></div>
+  <div class="hint">数据来自 config.json 的 platforms，改完重启服务生效。深链把过滤条件编在链接里，点过去就是筛好的结果。</div>
+</div>
+
+</div>
+
+<!-- JD 录入/编辑弹窗 -->
+<div id="jdModal" hidden>
+  <div class="jdm-box">
+    <div class="jdm-head"><span id="jdmTitle">录入 JD</span>
+      <button id="jdmClose" class="jdm-x" title="关闭">✕</button></div>
+    <div class="jdm-body">
+      <textarea id="jdRaw" rows="10" placeholder="粘贴 JD 全文（微信/电鸭/BOSS 复制文本均可）。空缺的薪资/地点/联系方式会自动从正文抽取，保存后可再编辑。"></textarea>
+      <div class="jdm-grid">
+        <label>职位名 <input id="jdTitle" type="text" placeholder="留空取正文首行"></label>
+        <label>公司 <input id="jdCompany" type="text"></label>
+        <label>地点 <input id="jdLocation" type="text" placeholder="自动抽取"></label>
+        <label>薪资 <input id="jdSalary" type="text" placeholder="自动抽取"></label>
+        <label>联系方式 <input id="jdContact" type="text" placeholder="邮箱/微信，自动抽取"></label>
+        <label>链接 <input id="jdUrl" type="text" placeholder="原始帖子链接（可空）"></label>
+        <label>赛道 <select id="jdTrack"><option value="">未指定</option></select></label>
+        <label>发布日期 <input id="jdPub" type="date"></label>
+      </div>
+    </div>
+    <div class="jdm-foot">
+      <span id="jdmHint" class="mini"></span>
+      <button id="jdmSave" class="iconbtn wide">保存</button>
+    </div>
+  </div>
+</div>
+<style>
+#jdModal{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:99;display:flex;align-items:center;justify-content:center}
+#jdModal[hidden]{display:none}
+.jdm-box{background:var(--bg,#fff);color:var(--fg,#222);border:1px solid var(--line,#ddd);border-radius:10px;width:min(760px,94vw);max-height:90vh;display:flex;flex-direction:column;box-shadow:0 8px 40px rgba(0,0,0,.3)}
+.jdm-head{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line,#ddd);font-weight:600}
+.jdm-x{background:none;border:none;font-size:16px;cursor:pointer;color:inherit}
+.jdm-body{padding:12px 14px;overflow-y:auto}
+#jdRaw{width:100%;box-sizing:border-box;font:inherit;font-size:13px;padding:8px;border:1px solid var(--line,#ddd);border-radius:6px;background:var(--bg,#fff);color:inherit;resize:vertical}
+.jdm-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 12px;margin-top:10px}
+.jdm-grid label{display:flex;flex-direction:column;font-size:12px;gap:3px}
+.jdm-grid input,.jdm-grid select{font:inherit;font-size:13px;padding:5px 7px;border:1px solid var(--line,#ddd);border-radius:6px;background:var(--bg,#fff);color:inherit}
+.jdm-foot{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-top:1px solid var(--line,#ddd)}
+.jdm-foot .iconbtn{padding:6px 18px}
+@media (max-width:640px){.jdm-grid{grid-template-columns:1fr}}
+</style>
+<script src="/assets/panel.js"></script>
+</body>
+</html>

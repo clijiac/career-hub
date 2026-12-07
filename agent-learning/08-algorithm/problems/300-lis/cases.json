@@ -1,0 +1,65 @@
+{
+ "tests": [
+  {
+   "fn": "lengthOfLIS",
+   "mode": "eq",
+   "name": "基本",
+   "args": [
+    [
+     10,
+     9,
+     2,
+     5,
+     3,
+     7,
+     101,
+     18
+    ]
+   ],
+   "expect": 4
+  },
+  {
+   "fn": "lengthOfLIS",
+   "mode": "eq",
+   "name": "递减",
+   "args": [
+    [
+     7,
+     6,
+     5
+    ]
+   ],
+   "expect": 1
+  },
+  {
+   "fn": "lengthOfLIS",
+   "mode": "eq",
+   "name": "递增",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   "expect": 4
+  },
+  {
+   "fn": "lengthOfLIS",
+   "mode": "eq",
+   "name": "重复",
+   "args": [
+    [
+     0,
+     1,
+     0,
+     3,
+     2,
+     3
+    ]
+   ],
+   "expect": 4
+  }
+ ]
+}

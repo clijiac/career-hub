@@ -1,0 +1,17 @@
+{
+  "id": "070-climbing-stairs",
+  "title": "70. 爬楼梯",
+  "lc": 70,
+  "difficulty": "E",
+  "chapter": "10 动态规划",
+  "fn": "climbStairs",
+  "url": "https://leetcode.cn/problems/climbing-stairs/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "每次可爬 1 或 2 阶，爬到 n 阶共有多少种走法。\n\n```\nn=2 → 2    n=3 → 3    n=4 → 5\n```",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0070.%E7%88%AC%E6%A5%BC%E6%A2%AF%E5%AE%8C%E5%85%A8%E8%83%8C%E5%8C%85%E7%89%88%E6%9C%AC.md"
+}

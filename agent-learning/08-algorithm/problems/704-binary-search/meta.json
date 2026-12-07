@@ -1,0 +1,16 @@
+{
+  "id": "704-binary-search",
+  "title": "704. 二分查找",
+  "lc": 704,
+  "difficulty": "E",
+  "chapter": "01 数组与二分",
+  "fn": "search",
+  "url": "https://leetcode.cn/problems/binary-search/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "给定升序数组 `nums` 和目标值 `target`，返回下标，不存在返回 -1。要求 O(log n)。\n\n```\n输入: nums = [-1,0,3,5,9,12], target = 9\n输出: 4\n```",
+  "solution": "/03-materials/repos/leetcode-master/problems/0704.%E4%BA%8C%E5%88%86%E6%9F%A5%E6%89%BE.md"
+}

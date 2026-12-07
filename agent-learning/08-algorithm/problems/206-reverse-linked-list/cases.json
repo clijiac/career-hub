@@ -1,0 +1,78 @@
+{
+ "tests": [
+  {
+   "fn": "reverseList",
+   "mode": "eq",
+   "name": "五节点",
+   "args": [
+    {
+     "$list": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ],
+   "expect": {
+    "$list_out": [
+     5,
+     4,
+     3,
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "fn": "reverseList",
+   "mode": "eq",
+   "name": "两节点",
+   "args": [
+    {
+     "$list": [
+      1,
+      2
+     ]
+    }
+   ],
+   "expect": {
+    "$list_out": [
+     2,
+     1
+    ]
+   }
+  },
+  {
+   "fn": "reverseList",
+   "mode": "eq",
+   "name": "单节点",
+   "args": [
+    {
+     "$list": [
+      7
+     ]
+    }
+   ],
+   "expect": {
+    "$list_out": [
+     7
+    ]
+   }
+  },
+  {
+   "fn": "reverseList",
+   "mode": "eq",
+   "name": "空",
+   "args": [
+    {
+     "$list": []
+    }
+   ],
+   "expect": {
+    "$list_out": []
+   }
+  }
+ ]
+}

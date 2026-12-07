@@ -1,0 +1,16 @@
+{
+  "id": "455-assign-cookies",
+  "title": "455. 分发饼干",
+  "lc": 455,
+  "difficulty": "E",
+  "chapter": "09 贪心",
+  "fn": "findContentChildren",
+  "url": "https://leetcode.cn/problems/assign-cookies/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "`g` 孩子胃口、`s` 饼干尺寸，饼干 j 能满足孩子 i 当 s[j]>=g[i]，每孩至多一块。求最多满足几个孩子。\n\n```\ng=[1,2,3], s=[1,1] → 1\n```",
+  "solution": "/03-materials/repos/leetcode-master/problems/0455.%E5%88%86%E5%8F%91%E9%A5%BC%E5%B9%B2.md"
+}

@@ -1,0 +1,17 @@
+{
+  "id": "020-valid-parentheses",
+  "title": "20. 有效的括号",
+  "lc": 20,
+  "difficulty": "E",
+  "chapter": "06 栈与队列",
+  "fn": "isValid",
+  "url": "https://leetcode.cn/problems/valid-parentheses/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "判断括号串 `s` 是否有效：左括号必须被同类型右括号按正确顺序闭合。\n\n```\n\"()[]{}\" → true    \"([)]\" → false\n```",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0020.%E6%9C%89%E6%95%88%E7%9A%84%E6%8B%AC%E5%8F%B7.md"
+}

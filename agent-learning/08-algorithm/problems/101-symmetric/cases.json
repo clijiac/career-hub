@@ -1,0 +1,70 @@
+{
+ "tests": [
+  {
+   "fn": "isSymmetric",
+   "mode": "eq",
+   "name": "对称",
+   "args": [
+    {
+     "$tree": [
+      1,
+      2,
+      2,
+      3,
+      4,
+      4,
+      3
+     ]
+    }
+   ],
+   "expect": true
+  },
+  {
+   "fn": "isSymmetric",
+   "mode": "eq",
+   "name": "不对称",
+   "args": [
+    {
+     "$tree": [
+      1,
+      2,
+      2,
+      null,
+      3,
+      null,
+      3
+     ]
+    }
+   ],
+   "expect": false
+  },
+  {
+   "fn": "isSymmetric",
+   "mode": "eq",
+   "name": "单点",
+   "args": [
+    {
+     "$tree": [
+      1
+     ]
+    }
+   ],
+   "expect": true
+  },
+  {
+   "fn": "isSymmetric",
+   "mode": "eq",
+   "name": "值不同",
+   "args": [
+    {
+     "$tree": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "expect": false
+  }
+ ]
+}

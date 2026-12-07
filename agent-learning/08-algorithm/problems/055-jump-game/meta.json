@@ -1,0 +1,17 @@
+{
+  "id": "055-jump-game",
+  "title": "55. 跳跃游戏",
+  "lc": 55,
+  "difficulty": "M",
+  "chapter": "09 贪心",
+  "fn": "canJump",
+  "url": "https://leetcode.cn/problems/jump-game/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "`nums[i]` 表示从 i 最多可跳的步数，判断能否到达最后一个下标。\n\n```\n输入: [2,3,1,1,4] → true    [3,2,1,0,4] → false\n```\n\n维护可达最远点。",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0055.%E8%B7%B3%E8%B7%83%E6%B8%B8%E6%88%8F.md"
+}

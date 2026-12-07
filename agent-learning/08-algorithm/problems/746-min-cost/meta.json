@@ -1,0 +1,16 @@
+{
+  "id": "746-min-cost",
+  "title": "746. 使用最小花费爬楼梯",
+  "lc": 746,
+  "difficulty": "E",
+  "chapter": "10 动态规划",
+  "fn": "minCostClimbingStairs",
+  "url": "https://leetcode.cn/problems/min-cost/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "`cost[i]` 是踩第 i 阶的花费，可一次爬 1 或 2 阶，起点可选 0 或 1。求到顶的最小花费。\n\n```\n输入: [10,15,20] → 15  (踩 1 号再两步到顶)\n```",
+  "solution": "/03-materials/repos/leetcode-master/problems/0746.%E4%BD%BF%E7%94%A8%E6%9C%80%E5%B0%8F%E8%8A%B1%E8%B4%B9%E7%88%AC%E6%A5%BC%E6%A2%AF.md"
+}

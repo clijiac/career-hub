@@ -1,0 +1,87 @@
+{
+ "tests": [
+  {
+   "fn": "removeDuplicates",
+   "name": "基本",
+   "mode": "inplace",
+   "args": [
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     2,
+     2,
+     3,
+     3,
+     4
+    ]
+   ],
+   "expect": {
+    "ret": 5,
+    "arg0": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ]
+   }
+  },
+  {
+   "fn": "removeDuplicates",
+   "name": "无重复",
+   "mode": "inplace",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "expect": {
+    "ret": 3,
+    "arg0": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "fn": "removeDuplicates",
+   "name": "全同",
+   "mode": "inplace",
+   "args": [
+    [
+     7,
+     7,
+     7
+    ]
+   ],
+   "expect": {
+    "ret": 1,
+    "arg0": [
+     7
+    ]
+   }
+  },
+  {
+   "fn": "removeDuplicates",
+   "name": "单",
+   "mode": "inplace",
+   "args": [
+    [
+     1
+    ]
+   ],
+   "expect": {
+    "ret": 1,
+    "arg0": [
+     1
+    ]
+   }
+  }
+ ]
+}

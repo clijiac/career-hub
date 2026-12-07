@@ -1,0 +1,70 @@
+{
+ "tests": [
+  {
+   "fn": "hasPathSum",
+   "mode": "eq",
+   "name": "存在",
+   "args": [
+    {
+     "$tree": [
+      5,
+      4,
+      8,
+      11,
+      null,
+      13,
+      4,
+      7,
+      2,
+      null,
+      null,
+      null,
+      1
+     ]
+    },
+    22
+   ],
+   "expect": true
+  },
+  {
+   "fn": "hasPathSum",
+   "mode": "eq",
+   "name": "不存在",
+   "args": [
+    {
+     "$tree": [
+      1,
+      2,
+      3
+     ]
+    },
+    5
+   ],
+   "expect": false
+  },
+  {
+   "fn": "hasPathSum",
+   "mode": "eq",
+   "name": "空非零",
+   "args": [
+    {
+     "$tree": []
+    },
+    1
+   ],
+   "expect": false
+  },
+  {
+   "fn": "hasPathSum",
+   "mode": "eq",
+   "name": "空零",
+   "args": [
+    {
+     "$tree": []
+    },
+    0
+   ],
+   "expect": false
+  }
+ ]
+}

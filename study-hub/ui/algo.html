@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>study-hub · 算法判题</title>
+<link rel="stylesheet" href="/assets/app.css">
+<style>
+/* ---- 判题页专用（令牌化，跟随 app.css 主题） ---- */
+.al-wrap{display:grid;grid-template-columns:15.5rem minmax(19rem,.95fr) minmax(23rem,1.15fr);gap:0.875rem;padding:0.875rem;height:calc(100vh - var(--top-h));box-sizing:border-box}
+.al-pick{display:none}
+.al-col{background:var(--panel);border:1px solid var(--line);border-radius:var(--r-xl);overflow:auto;min-height:0}
+.al-list{padding:0.375rem 0.5rem}
+.al-ch{font-size:var(--fs-micro);color:var(--dim);letter-spacing:.08em;margin:0.875rem 0.375rem 0.375rem;text-transform:uppercase}
+.al-ch:first-child{margin-top:0.25rem}
+.al-item{display:flex;align-items:baseline;gap:0.375rem;padding:0.4rem 0.625rem;border-radius:var(--r-md);color:var(--text);text-decoration:none;font-size:var(--fs-sub);cursor:pointer;border-left:3px solid transparent}
+.al-item .t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.al-item:hover{background:var(--panel2)}
+.al-item.on{background:var(--panel2);border-left-color:var(--accent2)}
+.al-item .diff{font-size:var(--fs-micro);flex:none}
+.d-E{color:#4ade80}.d-M{color:#fbbf24}.d-H{color:#f87171}
+.al-item .done{color:#4ade80;flex:none}
+.al-stmt{padding:1rem 1.125rem;font-size:var(--fs-ui);line-height:1.75}
+.al-stmt h2{font-size:var(--fs-h4);margin:0 0 0.25rem}
+.al-stmt .meta{font-size:var(--fs-micro);color:var(--dim);margin-bottom:0.875rem;display:flex;flex-wrap:wrap;gap:0.25rem 0.5rem;align-items:baseline}
+.al-stmt .meta a{color:var(--link)}
+.al-stmt pre{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r-md);padding:0.625rem 0.75rem;overflow:auto;font-size:var(--fs-sub)}
+.al-stmt code{font-family:ui-monospace,Consolas,monospace;color:#a5d6ff;font-size:var(--fs-sub)}
+.al-code{display:flex;flex-direction:column}
+.al-editor{flex:1;width:100%;background:var(--bg2);color:var(--text);border:0;resize:none;outline:none;padding:0.875rem 1rem;font:13.5px/1.65 ui-monospace,Consolas,monospace;tab-size:4;box-sizing:border-box;min-height:12.5rem}
+.al-bar{display:flex;gap:0.5rem;align-items:center;padding:0.5rem 0.625rem;border-top:1px solid var(--line);background:var(--panel)}
+/* 语言分段控件 */
+.ltab{background:var(--panel2);color:var(--muted);border:1px solid var(--line2);border-radius:var(--r-sm);height:1.625rem;padding:0 0.75rem;font-size:var(--fs-sub);cursor:pointer;transition:color .15s,border-color .15s,background .15s}
+.ltab:hover{color:var(--text);border-color:var(--accent-dim)}
+.ltab.on{color:var(--accent);border-color:var(--accent-dim);background:color-mix(in srgb,var(--accent) 12%,transparent)}
+#langTabs{display:flex;gap:0.375rem}
+.al-res{max-height:42%;overflow:auto;border-top:1px solid var(--line);padding:0.625rem 0.875rem;font-size:var(--fs-sub)}
+.al-t{padding:0.313rem 0;display:flex;gap:0.5rem;align-items:baseline}
+.al-t .ok{color:#4ade80}.al-t .no{color:#f87171}
+.al-err{margin-top:0.5rem;background:#2a1215;border:1px solid #7f1d1d;border-radius:var(--r-md);padding:0.625rem 0.75rem;color:#fca5a5;font:12px/1.6 ui-monospace,monospace;white-space:pre-wrap;overflow:auto}
+.al-stdout-h{margin:0.75rem 0 0.375rem;color:var(--dim);font-size:var(--fs-micro);letter-spacing:.04em}
+.al-stdout{margin:0;background:var(--bg2);border:1px solid var(--line);border-radius:var(--r-md);padding:0.625rem 0.75rem;color:var(--text);font:12px/1.6 ui-monospace,Consolas,monospace;white-space:pre-wrap;overflow:auto;max-height:12rem}
+.al-pass{color:#4ade80;font-weight:600}
+.al-empty{color:var(--dim);padding:1.25rem;text-align:center}
+.spin{opacity:.6}
+/* iPad mini 竖屏(744px) ~ 平板：下拉选题 + 题面|编辑器两栏 */
+@media (max-width:1100px){
+  .al-wrap{grid-template-columns:minmax(17.5rem,.9fr) 1.1fr;grid-template-rows:auto 1fr}
+  .al-pick{display:block;grid-column:1/-1;width:100%;box-sizing:border-box;
+    background:var(--panel);color:var(--text);border:1px solid var(--line2);border-radius:var(--r-md);
+    padding:0.625rem 0.75rem;font-size:15px}
+  .al-list-col{display:none}
+}
+/* 手机：单栏堆叠，运行栏吸底 */
+@media (max-width:743px){
+  .topbar{gap:.6rem}
+  .topbar .tabs a{padding:0 .5rem}
+  #stat{display:none}
+  .al-wrap{grid-template-columns:1fr;grid-template-rows:none;height:auto;min-height:calc(100vh - var(--top-h));gap:0.625rem;padding:0.625rem}
+  .al-col{overflow:visible}
+  .al-stmt{padding:0.75rem 0.875rem;max-height:42vh;overflow-y:auto}
+  .al-editor{min-height:44vh;font-size:16px}   /* ≥16px 防 iOS 聚焦自动缩放 */
+  .al-bar{position:sticky;bottom:0;z-index:5}
+  .al-bar .iconbtn{min-height:40px}
+  .al-res{max-height:none}
+  .al-t{padding:0.438rem 0}
+}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <span class="brand">STUDY<span class="brand-dim">://</span>HUB</span>
+  <div class="tabs">
+    <a class="iconbtn wide" href="/" style="text-decoration:none">学习站</a>
+    <a class="iconbtn wide" href="/jobs/" style="text-decoration:none">岗位面板</a>
+  </div>
+  <div class="top-actions">
+    <span id="stat" class="mono"></span>
+  </div>
+</div>
+
+<div class="al-wrap">
+  <select id="pselect" class="al-pick" aria-label="选择题目"></select>
+  <div class="al-col al-list-col"><div id="plist" class="al-list"><div class="al-empty">加载中…</div></div></div>
+  <div class="al-col"><div id="stmt" class="al-stmt"><div class="al-empty">← 选一道题开始</div></div></div>
+  <div class="al-col al-code">
+    <div class="al-bar" style="border-top:0;border-bottom:1px solid #1e2a3d">
+      <div id="langTabs" style="display:flex;gap:4px"></div>
+    </div>
+    <textarea id="code" class="al-editor" spellcheck="false" placeholder="# 选题后这里出现代码骨架"></textarea>
+    <div class="al-bar">
+      <button id="runBtn" class="iconbtn wide">▶ 提交运行</button>
+      <button id="resetBtn" class="iconbtn wide">↺ 重置代码</button>
+      <span id="runStat" class="mono" style="margin-left:auto"></span>
+    </div>
+    <div id="res" class="al-res" style="display:none"></div>
+  </div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+let problems = [], cur = null, starters = {}, curLang = "python";
+const LANG_LABEL = {python:"Python", javascript:"JavaScript", typescript:"TypeScript"};
+const escHtml = s => String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;");
+
+const lsGet = (k,d)=>{try{return JSON.parse(localStorage[k])??d}catch{return d}};
+const lsSet = (k,v)=>localStorage[k]=JSON.stringify(v);
+const DONE_KEY="algo.done";
+
+function renderList(){
+  const done = lsGet(DONE_KEY,{});
+  const chapters = {};
+  for(const p of problems){ (chapters[p.chapter] ??= []).push(p); }
+  $("#plist").innerHTML = Object.entries(chapters).map(([ch,ps])=>
+    `<div class="al-ch">${ch}</div>` + ps.map(p=>
+      `<a class="al-item ${cur===p.id?'on':''}" data-id="${p.id}"><span class="t">${p.hot?'🔥':''}${p.title}</span>
+        <span class="diff d-${p.difficulty}">${{E:'易',M:'中',H:'难'}[p.difficulty]||''}</span>
+        ${done[p.id]?'<span class="done">✓</span>':''}</a>`).join("")
+  ).join("");
+  document.querySelectorAll(".al-item").forEach(a=>a.onclick=()=>select(a.dataset.id));
+  // 移动/平板下拉选题（optgroup 按章节）
+  $("#pselect").innerHTML = Object.entries(chapters).map(([ch,ps])=>
+    `<optgroup label="${ch}">` + ps.map(p=>
+      `<option value="${p.id}" ${cur===p.id?'selected':''}>${p.hot?'🔥':''}${p.title}${done[p.id]?' ✓':''}</option>`).join("")
+    + `</optgroup>`).join("");
+}
+
+async function select(id){
+  cur = id;
+  renderList();
+  const j = await (await fetch(`/api/algo/problem?id=${encodeURIComponent(id)}`)).json();
+  if(j.error){ $("#stmt").innerHTML = `<div class="al-empty">${j.error}</div>`; return; }
+  starters = j.starters || {};
+  $("#stmt").innerHTML = `<h2>${j.hot?'🔥 ':''}${j.title}</h2>
+    <div class="meta">${j.chapter} · <a href="${j.url}" target="_blank" rel="noopener">LeetCode ${j.lc} ↗</a>${j.solution?` · <a href="${j.solution}" target="_blank" rel="noopener">随想录题解 ↗</a>`:''}${j.hot?' · <span style="color:#fbbf24">Hot100</span>':''}</div>
+    ${renderMd(j.statement)}`;
+  if(!starters[curLang]) curLang = Object.keys(starters)[0] || "python";
+  renderLangTabs();
+  $("#code").value = localStorage[`algo.code.${id}.${curLang}`] ?? starters[curLang] ?? "";
+  $("#res").style.display="none"; $("#runStat").textContent="";
+  history.replaceState(null,"",`?p=${id}`);
+}
+
+// 极简 md：代码块/行内代码/换行
+function renderMd(t){
+  const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+  return esc(t).replace(/```([\s\S]*?)```/g,(m,c)=>`<pre><code>${c.trim()}</code></pre>`)
+               .replace(/`([^`]+)`/g,"<code>$1</code>")
+               .replace(/\*\*([^*]+)\*\*/g,"<b>$1</b>")
+               .replace(/\n/g,"<br>");
+}
+
+function renderLangTabs(){
+  $("#langTabs").innerHTML = Object.keys(starters).map(l=>
+    `<button class="ltab${l===curLang?' on':''}" data-lang="${l}">${LANG_LABEL[l]||l}</button>`).join("");
+  document.querySelectorAll("#langTabs button").forEach(b=>b.onclick=()=>{
+    if(b.dataset.lang===curLang) return;
+    curLang = b.dataset.lang;
+    renderLangTabs();
+    $("#code").value = localStorage[`algo.code.${cur}.${curLang}`] ?? starters[curLang] ?? "";
+  });
+}
+
+$("#code").addEventListener("input", e=>{
+  if(cur) localStorage[`algo.code.${cur}.${curLang}`] = e.target.value;
+});
+$("#code").addEventListener("keydown", e=>{
+  if(e.key==="Tab"){ e.preventDefault();
+    const t=e.target,s=t.selectionStart;
+    t.value=t.value.slice(0,s)+"    "+t.value.slice(t.selectionEnd);
+    t.selectionStart=t.selectionEnd=s+4;
+  }
+});
+
+$("#pselect").addEventListener("change", e=>select(e.target.value));
+
+$("#resetBtn").onclick = ()=>{ if(cur){ $("#code").value = starters[curLang]||""; localStorage.removeItem(`algo.code.${cur}.${curLang}`);} };
+
+$("#runBtn").onclick = async ()=>{
+  if(!cur) return;
+  const btn=$("#runBtn"); btn.classList.add("spin"); btn.disabled=true;
+  $("#runStat").textContent="运行中…";
+  try{
+    const r = await (await fetch("/api/algo/run",{method:"POST",
+      headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({id:cur, lang:curLang, code:$("#code").value})})).json();
+    showResult(r);
+  }catch(e){
+    $("#res").style.display="block";
+    $("#res").innerHTML=`<div class="al-err">请求失败: ${e}</div>`;
+    $("#runStat").textContent="";
+  }
+  btn.classList.remove("spin"); btn.disabled=false;
+};
+
+function showResult(r){
+  const box=$("#res"); box.style.display="block";
+  let h="";
+  for(const t of r.results||[])
+    h+=`<div class="al-t"><span class="${t.ok?'ok':'no'}">${t.ok?'✓':'✗'}</span><span>${t.name}</span><span style="color:#5b6b85">${t.hint||''}</span></div>`;
+  if(r.error) h+=`<div class="al-err">${(r.stage?`[${r.stage}] `:"")}${r.error}${r.tb?"\n\n"+r.tb:""}</div>`;
+  if(r.stdout) h+=`<div class="al-stdout-h">标准输出 (stdout)</div><pre class="al-stdout"><code>${escHtml(r.stdout)}</code></pre>`;
+  box.innerHTML = h || '<div class="al-empty">无结果</div>';
+  if(r.ok){
+    $("#runStat").innerHTML='<span class="al-pass">全部通过 ✓</span>';
+    const d=lsGet(DONE_KEY,{}); d[cur]=1; lsSet(DONE_KEY,d); renderList();
+  }else{
+    $("#runStat").textContent = r.results ? `${r.results.filter(t=>t.ok).length}/${r.results.length} 通过` : "";
+  }
+}
+
+(async ()=>{
+  const j = await (await fetch("/api/algo/problems")).json();
+  problems = j.problems||[];
+  $("#stat").textContent = `${problems.length} 题`;
+  const q = new URLSearchParams(location.search).get("p");
+  renderList();
+  if(q && problems.some(p=>p.id===q)) select(q);
+  else if(problems[0]) select(problems[0].id);
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "id": "104-max-depth",
+  "title": "104. 二叉树的最大深度",
+  "lc": 104,
+  "difficulty": "E",
+  "chapter": "07 二叉树",
+  "fn": "maxDepth",
+  "url": "https://leetcode.cn/problems/max-depth/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "返回二叉树最大深度。`t2n(层序列表)` 构造测试树；`TreeNode` 类已预置。",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0104.%E4%BA%8C%E5%8F%89%E6%A0%91%E7%9A%84%E6%9C%80%E5%A4%A7%E6%B7%B1%E5%BA%A6.md"
+}

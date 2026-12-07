@@ -1,0 +1,17 @@
+{
+  "id": "209-min-subarray",
+  "title": "209. 长度最小的子数组",
+  "lc": 209,
+  "difficulty": "M",
+  "chapter": "01 数组与二分",
+  "fn": "minSubArrayLen",
+  "url": "https://leetcode.cn/problems/min-subarray/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "给定正整数数组 `nums` 和目标 `target`，找出**和 ≥ target** 的最短连续子数组长度，没有则返回 0。\n\n```\n输入: target = 7, nums = [2,3,1,2,4,3] → 输出: 2  （子数组 [4,3]）\n```",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0209.%E9%95%BF%E5%BA%A6%E6%9C%80%E5%B0%8F%E7%9A%84%E5%AD%90%E6%95%B0%E7%BB%84.md"
+}

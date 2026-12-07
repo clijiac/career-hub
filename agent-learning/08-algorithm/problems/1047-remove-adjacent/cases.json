@@ -1,0 +1,40 @@
+{
+ "tests": [
+  {
+   "fn": "removeDuplicates",
+   "mode": "eq",
+   "name": "基本",
+   "args": [
+    "abbaca"
+   ],
+   "expect": "ca"
+  },
+  {
+   "fn": "removeDuplicates",
+   "mode": "eq",
+   "name": "连锁",
+   "args": [
+    "azxxzy"
+   ],
+   "expect": "ay"
+  },
+  {
+   "fn": "removeDuplicates",
+   "mode": "eq",
+   "name": "无消",
+   "args": [
+    "abcd"
+   ],
+   "expect": "abcd"
+  },
+  {
+   "fn": "removeDuplicates",
+   "mode": "eq",
+   "name": "全消",
+   "args": [
+    "aabb"
+   ],
+   "expect": ""
+  }
+ ]
+}

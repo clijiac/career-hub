@@ -1,0 +1,49 @@
+{
+ "tests": [
+  {
+   "fn": "climbStairs",
+   "mode": "eq",
+   "name": "n2",
+   "args": [
+    2
+   ],
+   "expect": 2
+  },
+  {
+   "fn": "climbStairs",
+   "mode": "eq",
+   "name": "n3",
+   "args": [
+    3
+   ],
+   "expect": 3
+  },
+  {
+   "fn": "climbStairs",
+   "mode": "eq",
+   "name": "n5",
+   "args": [
+    5
+   ],
+   "expect": 8
+  },
+  {
+   "fn": "climbStairs",
+   "mode": "eq",
+   "name": "n10",
+   "args": [
+    10
+   ],
+   "expect": 89
+  },
+  {
+   "fn": "climbStairs",
+   "mode": "eq",
+   "name": "n1",
+   "args": [
+    1
+   ],
+   "expect": 1
+  }
+ ]
+}

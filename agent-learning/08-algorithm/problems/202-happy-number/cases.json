@@ -1,0 +1,40 @@
+{
+ "tests": [
+  {
+   "fn": "isHappy",
+   "mode": "eq",
+   "name": "19",
+   "args": [
+    19
+   ],
+   "expect": true
+  },
+  {
+   "fn": "isHappy",
+   "mode": "eq",
+   "name": "2",
+   "args": [
+    2
+   ],
+   "expect": false
+  },
+  {
+   "fn": "isHappy",
+   "mode": "eq",
+   "name": "1",
+   "args": [
+    1
+   ],
+   "expect": true
+  },
+  {
+   "fn": "isHappy",
+   "mode": "eq",
+   "name": "7",
+   "args": [
+    7
+   ],
+   "expect": true
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "344-reverse-string",
+  "title": "344. 反转字符串",
+  "lc": 344,
+  "difficulty": "E",
+  "chapter": "04 字符串",
+  "fn": "reverseString",
+  "url": "https://leetcode.cn/problems/reverse-string/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "原地反转字符数组 `s`（不要 return）。\n\n```\n输入: [\"h\",\"e\",\"l\",\"l\",\"o\"] → [\"o\",\"l\",\"l\",\"e\",\"h\"]\n```",
+  "solution": "/03-materials/repos/leetcode-master/problems/0344.%E5%8F%8D%E8%BD%AC%E5%AD%97%E7%AC%A6%E4%B8%B2.md"
+}

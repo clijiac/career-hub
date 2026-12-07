@@ -1,0 +1,530 @@
+{
+  "sources": [
+    "bytedance",
+    "xiaomi",
+    "tencent",
+    "baidu",
+    "meituan",
+    "jd",
+    "boss",
+    "liepin",
+    "github_hiring",
+    "bilibili",
+    "xiaohongshu",
+    "didi",
+    "beisen",
+    "jobspy",
+    "linkedin",
+    "remoteok",
+    "weworkremotely",
+    "hn_hiring",
+    "v2ex",
+    "remoteai",
+    "terac",
+    "hn_jobs"
+  ],
+  "platforms": [
+    {
+      "group": "海外远程职位板",
+      "hint": "雇主直招全职/合同岗。能不能做取决于单个 JD 的 location 条款——认准 worldwide / anywhere，避开 US only 和严苛时区要求。",
+      "items": [
+        {
+          "name": "RemoteAI",
+          "url": "https://remoteai.io/v2/jobs",
+          "st": "auto",
+          "desc": "垂直 AI 远程板：LLM/MLOps/Prompt/自动化，全职+合同混合，单价高",
+          "note": "已接入自动采集；每岗 location 标远程范围（Remote: Italy ≠ worldwide），投递前必看",
+          "links": [
+            [
+              "AI/ML 工程",
+              "https://remoteai.io/v2/jobs/ai-ml-engineering"
+            ],
+            [
+              "NLP·Prompt",
+              "https://remoteai.io/v2/jobs/nlp-prompt-engineering"
+            ],
+            [
+              "MLOps·基建",
+              "https://remoteai.io/v2/jobs/mlops-infrastructure"
+            ],
+            [
+              "自动化",
+              "https://remoteai.io/v2/jobs/automation"
+            ]
+          ]
+        },
+        {
+          "name": "Himalayas",
+          "url": "https://himalayas.app/jobs",
+          "st": "manual",
+          "desc": "纯远程职位板（10万+岗），免费申请，可按薪资/时区/国家过滤",
+          "note": "Cloudflare 挑战过不去（TLS伪装/有头/无头全试过），只能手动刷；公司档案页列「在哪些国家招人」，先查再投"
+        },
+        {
+          "name": "Wellfound",
+          "url": "https://wellfound.com/",
+          "st": "manual",
+          "desc": "创业公司招聘市场（原 AngelList），薪资/股权/远程政策写在 JD 上",
+          "note": "搜索必须登录，公开页只是营销壳；登录后用 remote-only + 时区过滤"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/jobs",
+          "st": "auto",
+          "desc": "YC 系创业公司直发 + 每月 1 号 Who is hiring 帖，worldwide remote 浓度高",
+          "note": "hn_hiring 源；聚合站可按 remote/技术栈过滤月帖岗位",
+          "links": [
+            [
+              "Jobs 板",
+              "https://news.ycombinator.com/jobs"
+            ],
+            [
+              "月帖聚合",
+              "https://kennytilton.github.io/whoishiring/"
+            ],
+            [
+              "最新月帖",
+              "https://hn.algolia.com/?query=who%20is%20hiring&sort=byDate&type=story"
+            ]
+          ]
+        },
+        {
+          "name": "LinkedIn",
+          "url": "https://www.linkedin.com/jobs/",
+          "st": "semi",
+          "desc": "成熟 SaaS 的 Java/C#/全栈岗主要在这；深链里 f_WT=2 是远程过滤参数",
+          "note": "浏览器源（localagent 在用户会话跑）；深链可直接收藏，免每次重设过滤",
+          "links": [
+            [
+              "远程·全栈",
+              "https://www.linkedin.com/jobs/search/?keywords=full%20stack%20engineer&f_WT=2"
+            ],
+            [
+              "远程·前端",
+              "https://www.linkedin.com/jobs/search/?keywords=frontend%20engineer&f_WT=2"
+            ],
+            [
+              "远程·后端",
+              "https://www.linkedin.com/jobs/search/?keywords=backend%20engineer&f_WT=2"
+            ],
+            [
+              "远程·AI Agent",
+              "https://www.linkedin.com/jobs/search/?keywords=ai%20agent%20engineer&f_WT=2"
+            ]
+          ]
+        },
+        {
+          "name": "RemoteOK",
+          "url": "https://remoteok.com/",
+          "st": "auto",
+          "desc": "老牌远程职位板，标签直达好用",
+          "note": "remoteok 源",
+          "links": [
+            [
+              "React",
+              "https://remoteok.com/remote-react-jobs"
+            ],
+            [
+              "Node.js",
+              "https://remoteok.com/remote-nodejs-jobs"
+            ]
+          ]
+        },
+        {
+          "name": "WeWorkRemotely",
+          "url": "https://weworkremotely.com/",
+          "st": "auto",
+          "desc": "老牌远程职位板，编程分类齐全",
+          "note": "weworkremotely 源",
+          "links": [
+            [
+              "全栈编程",
+              "https://weworkremotely.com/categories/remote-full-stack-programming-jobs"
+            ]
+          ]
+        },
+        {
+          "name": "Terac",
+          "url": "https://terac.com/opportunities",
+          "st": "auto",
+          "desc": "专家兼职市场（调研访谈+AI 数据），严格说不算全职远程岗",
+          "note": "已接入自动采集；偏专家兼职非全职。注意政府证件+社交+IP 三方交叉验证，风控最严"
+        }
+      ]
+    },
+    {
+      "group": "国内招聘平台",
+      "hint": "综合招聘站与社区板。Boss/猎聘走浏览器自采集（DrissionPage 真 Chrome 接管，登录态在 data/dp-profile-*）。",
+      "items": [
+        {
+          "name": "Boss直聘",
+          "url": "https://www.zhipin.com",
+          "st": "semi",
+          "desc": "国内主力招聘站，浏览器自采集（扫码登录）",
+          "note": "boss 源"
+        },
+        {
+          "name": "猎聘",
+          "url": "https://www.liepin.com",
+          "st": "semi",
+          "desc": "中高端招聘站，浏览器自采集",
+          "note": "liepin 源"
+        },
+        {
+          "name": "谁在招人（阮一峰周刊）",
+          "url": "https://github.com/ruanyf/weekly/issues?q=%E8%B0%81%E5%9C%A8%E6%8B%9B%E4%BA%BA",
+          "st": "auto",
+          "desc": "GitHub 月度招聘帖，远程/小团队浓度高",
+          "note": "github_hiring 源，每月开新帖自动跟随"
+        },
+        {
+          "name": "V2EX 酷工作",
+          "url": "https://www.v2ex.com/go/cv",
+          "st": "auto",
+          "desc": "国内远程/技术岗社区板",
+          "note": "v2ex 源"
+        },
+        {
+          "name": "Indeed",
+          "url": "https://www.indeed.com",
+          "st": "auto",
+          "desc": "全球最大招聘聚合，jobspy 库采集（走代理）",
+          "note": "jobspy 源，海外岗多但需自行甄别 remote 范围"
+        }
+      ]
+    },
+    {
+      "group": "大厂官网（社招）",
+      "hint": "官方接口全量抓取，本地按赛道过滤——面板监控已足够，这里的链接用于手动精查特定方向。",
+      "items": [
+        {
+          "name": "字节跳动",
+          "url": "https://jobs.bytedance.com/experienced/position",
+          "st": "auto",
+          "desc": "飞书 ATS",
+          "note": "bytedance 源"
+        },
+        {
+          "name": "小米",
+          "url": "https://hr.xiaomi.com/",
+          "st": "auto",
+          "desc": "飞书 ATS",
+          "note": "xiaomi 源"
+        },
+        {
+          "name": "腾讯",
+          "url": "https://careers.tencent.com/search.html",
+          "st": "auto",
+          "desc": "官网接口",
+          "note": "tencent 源"
+        },
+        {
+          "name": "百度",
+          "url": "https://talent.baidu.com/jobs/list",
+          "st": "auto",
+          "desc": "官网接口",
+          "note": "baidu 源"
+        },
+        {
+          "name": "美团",
+          "url": "https://zhaopin.meituan.com/web/position?hiringType=2_3",
+          "st": "auto",
+          "desc": "官网接口",
+          "note": "meituan 源"
+        },
+        {
+          "name": "京东",
+          "url": "https://zhaopin.jd.com/web/job/job_info_list/3",
+          "st": "auto",
+          "desc": "官网接口",
+          "note": "jd 源"
+        },
+        {
+          "name": "B站",
+          "url": "https://jobs.bilibili.com/society/positions",
+          "st": "auto",
+          "desc": "官网接口",
+          "note": "bilibili 源"
+        },
+        {
+          "name": "小红书",
+          "url": "https://job.xiaohongshu.com/social/position",
+          "st": "auto",
+          "desc": "官网接口",
+          "note": "xiaohongshu 源"
+        },
+        {
+          "name": "滴滴",
+          "url": "https://talent.didiglobal.com/social/list",
+          "st": "auto",
+          "desc": "官网接口",
+          "note": "didi 源"
+        },
+        {
+          "name": "北森系四公司",
+          "url": "https://popmart.zhiye.com",
+          "st": "auto",
+          "desc": "泡泡玛特/喜茶/蒙牛/名创优品（北森 zhiye.com 平台）",
+          "note": "beisen 源，公司在 config.json beisen_companies 里配"
+        }
+      ]
+    },
+    {
+      "group": "AI 兼职平台（避坑参考）",
+      "hint": "平台当雇主，KYC+IP+支付三重验证。调研结论：头部几家合同级排除中国大陆，基本不值得试——列出仅为避坑参考，肉身在海外的忽略此组提示。",
+      "items": [
+        {
+          "name": "OpenTrain",
+          "url": "https://www.opentrain.ai/jobs",
+          "st": "manual",
+          "desc": "AI 训练人才市场：RLHF/评估/标注，雇主发岗 trainer 申请",
+          "note": "⚠️ 唯一逐岗核实的：每岗明写 Open to applicants in 国家名单，抽查岗不含中国但雇主各异"
+        },
+        {
+          "name": "DataAnnotation",
+          "url": "https://www.dataannotation.tech/",
+          "st": "manual",
+          "desc": "AI 训练任务平台，编程岗 $40-150+/hr，PayPal 付款",
+          "note": "⚠️ 核心招募美加英爱澳新 6 国；他国能注册但可能永远收不到入门考核（无拒绝无通知）"
+        },
+        {
+          "name": "Mercor",
+          "url": "https://www.mercor.com/",
+          "st": "blocked",
+          "desc": "专家 AI 训练平台，公开岗 $65-190/hr",
+          "note": "❌ 官方明确排除中国/港澳；Persona KYC 按 IP 判国，验证时要求关 VPN"
+        },
+        {
+          "name": "Turing",
+          "url": "https://work.turing.com/",
+          "st": "blocked",
+          "desc": "AI 数据公司（OpenAI 编码数据供应商之一），4M+ 工程师池",
+          "note": "❌ 帮助中心写明大陆居民不可申请；多合同要求每日 4h 美西时间重叠"
+        },
+        {
+          "name": "micro1",
+          "url": "https://www.micro1.ai/experts",
+          "st": "blocked",
+          "desc": "AI 训练+人才匹配，客户为前沿 AI 实验室",
+          "note": "❌ 全球招募但排除中国等 20+ 国；KYC+Deel 合同"
+        }
+      ]
+    }
+  ],
+  "beisen_companies": [
+    {
+      "name": "泡泡玛特(社招)",
+      "host": "https://popmart.zhiye.com",
+      "category": 1
+    },
+    {
+      "name": "喜茶(社招)",
+      "host": "https://heytea.zhiye.com",
+      "category": 1,
+      "page_size": 200
+    },
+    {
+      "name": "蒙牛(社招)",
+      "host": "https://mengniu.zhiye.com",
+      "category": 1
+    },
+    {
+      "name": "名创优品(社招)",
+      "host": "https://miniso.zhiye.com",
+      "category": 1,
+      "page_size": 3
+    }
+  ],
+  "collect_cooldown_hours": 2,
+  "github_hiring_issue": "ruanyf/weekly#12953",
+  "github_hiring_months": 2,
+  "github_token": "",
+  "browser_headless": false,
+  "browser_keywords": [
+    ".NET",
+    "React",
+    "前端",
+    "Agent",
+    "AI应用"
+  ],
+  "browser_pages": 2,
+  "browser_max_cards": 20,
+  "browser_linkedin_max": 20,
+  "browser_linkedin_keywords": [
+    "agent engineer",
+    "backend engineer",
+    "frontend engineer",
+    "full stack developer"
+  ],
+  "browser_desc_max": 15,
+  "browser_wait_login_sec": 600,
+  "browser_chrome_path": "",
+  "browser_domestic_port": 9322,
+  "browser_intl_port": 9323,
+  "browser_profile_domestic": "data/dp-profile-domestic",
+  "browser_profile_intl": "data/dp-profile-intl",
+  "browser_attach_domestic": "",
+  "browser_attach_intl": "",
+  "browser_prelogin_mode": "always",
+  "browser_keep_open": false,
+  "browser_skip_seen": true,
+  "browser_session_detail": true,
+  "tracks": {
+    "agent": {
+      "search_keywords": [
+        "Agent",
+        "大模型",
+        "AIGC",
+        "智能体",
+        "LLM"
+      ],
+      "include_keywords": [
+        "agent",
+        "智能体",
+        "大模型",
+        "llm",
+        "aigc",
+        "rag",
+        "prompt",
+        "copilot",
+        "ai应用",
+        "生成式",
+        "agi",
+        "langchain",
+        "多模态",
+        "nlp",
+        "自然语言",
+        "机器学习",
+        "深度学习",
+        "人工智能",
+        "ai工程师",
+        "算法"
+      ],
+      "browser_keywords": [
+        "Agent",
+        "大模型",
+        "AI应用"
+      ]
+    },
+    "backend": {
+      "search_keywords": [
+        "后端",
+        "Java",
+        "Golang",
+        "Python",
+        ".NET",
+        "C#",
+        "C++",
+        "服务端",
+        "Node.js",
+        "PHP"
+      ],
+      "include_keywords": [],
+      "browser_keywords": [
+        "后端",
+        "Java",
+        ".NET",
+        "Golang"
+      ]
+    },
+    "frontend": {
+      "search_keywords": [
+        "前端",
+        "前端开发",
+        "Web前端",
+        "React",
+        "Vue",
+        "iOS",
+        "Android",
+        "移动端",
+        "Flutter",
+        "小程序"
+      ],
+      "include_keywords": [],
+      "browser_keywords": [
+        "前端",
+        "React",
+        "移动端"
+      ]
+    },
+    "test": {
+      "search_keywords": [
+        "测试",
+        "测试开发",
+        "QA",
+        "自动化测试"
+      ],
+      "include_keywords": [],
+      "browser_keywords": [
+        "测试"
+      ]
+    },
+    "devops": {
+      "search_keywords": [
+        "运维",
+        "SRE",
+        "DevOps",
+        "云计算"
+      ],
+      "include_keywords": [],
+      "browser_keywords": [
+        "运维",
+        "SRE"
+      ]
+    },
+    "data": {
+      "search_keywords": [
+        "数据开发",
+        "大数据",
+        "数据仓库",
+        "数据工程",
+        "ETL",
+        "数据分析"
+      ],
+      "include_keywords": [],
+      "browser_keywords": [
+        "数据开发"
+      ]
+    }
+  },
+  "exclude_title_keywords": [
+    "实习",
+    "intern",
+    "标注",
+    "审核",
+    "销售",
+    "主播",
+    "客服",
+    "外包",
+    "驻场",
+    "助教",
+    "讲师"
+  ],
+  "cities": [],
+  "getjobs_db": "../refs/get_jobs/db/getjobs.db",
+  "jobspy_sites": [
+    "indeed"
+  ],
+  "jobspy_location": "",
+  "jobspy_results": 50,
+  "jobspy_hours_old": 72,
+  "telegram": {
+    "enabled": false,
+    "bot_token": "",
+    "chat_id": ""
+  },
+  "proxy": "http://127.0.0.1:1080",
+  "request_timeout": 20,
+  "career_ops_dir": "",
+  "hiringcafe_keywords": [
+    "full stack .NET remote",
+    "C# .NET remote",
+    "React .NET remote",
+    "backend .NET remote"
+  ],
+  "startupjobs_keywords": [
+    ".NET",
+    "full stack engineer",
+    "React TypeScript"
+  ]
+}

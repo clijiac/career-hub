@@ -1,0 +1,17 @@
+{
+  "id": "015-three-sum",
+  "title": "15. 三数之和",
+  "lc": 15,
+  "difficulty": "M",
+  "chapter": "05 双指针",
+  "fn": "threeSum",
+  "url": "https://leetcode.cn/problems/three-sum/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "找出所有和为 0 且不重复的三元组（结果顺序任意）。\n\n```\n输入: [-1,0,1,2,-1,-4] → 输出: [[-1,-1,2],[-1,0,1]]\n```\n\n排序 + 固定一个数 + 对撞双指针；跳过相邻重复值去重。",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0015.%E4%B8%89%E6%95%B0%E4%B9%8B%E5%92%8C.md"
+}

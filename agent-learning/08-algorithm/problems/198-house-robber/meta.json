@@ -1,0 +1,17 @@
+{
+  "id": "198-house-robber",
+  "title": "198. 打家劫舍",
+  "lc": 198,
+  "difficulty": "M",
+  "chapter": "10 动态规划",
+  "fn": "rob",
+  "url": "https://leetcode.cn/problems/house-robber/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "不能偷相邻两家，求最大收益。\n\n```\n输入: [1,2,3,1] → 4  (偷 1 号 + 3 号)\n```\n\n`dp[i] = max(dp[i-1], dp[i-2] + nums[i])`",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0198.%E6%89%93%E5%AE%B6%E5%8A%AB%E8%88%8D.md"
+}

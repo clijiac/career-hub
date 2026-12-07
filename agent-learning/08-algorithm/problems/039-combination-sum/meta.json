@@ -1,0 +1,17 @@
+{
+  "id": "039-combination-sum",
+  "title": "39. 组合总和",
+  "lc": 39,
+  "difficulty": "M",
+  "chapter": "08 回溯",
+  "fn": "combinationSum",
+  "url": "https://leetcode.cn/problems/combination-sum/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "`candidates` 中数字可**重复使用**，求所有和为 `target` 的组合（无重复组合，顺序任意）。",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0039.%E7%BB%84%E5%90%88%E6%80%BB%E5%92%8C.md"
+}

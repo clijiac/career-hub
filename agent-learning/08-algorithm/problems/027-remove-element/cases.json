@@ -1,0 +1,91 @@
+{
+ "tests": [
+  {
+   "fn": "removeElement",
+   "name": "基本",
+   "mode": "inplace",
+   "args": [
+    [
+     3,
+     2,
+     2,
+     3
+    ],
+    3
+   ],
+   "expect": {
+    "ret": 2,
+    "arg0_sorted": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "fn": "removeElement",
+   "name": "全删",
+   "mode": "inplace",
+   "args": [
+    [
+     3,
+     3,
+     3
+    ],
+    3
+   ],
+   "expect": {
+    "ret": 0,
+    "arg0_sorted": []
+   }
+  },
+  {
+   "fn": "removeElement",
+   "name": "不删",
+   "mode": "inplace",
+   "args": [
+    [
+     1,
+     2,
+     4
+    ],
+    3
+   ],
+   "expect": {
+    "ret": 3,
+    "arg0_sorted": [
+     1,
+     2,
+     4
+    ]
+   }
+  },
+  {
+   "fn": "removeElement",
+   "name": "含重复",
+   "mode": "inplace",
+   "args": [
+    [
+     0,
+     1,
+     2,
+     2,
+     3,
+     0,
+     4,
+     2
+    ],
+    2
+   ],
+   "expect": {
+    "ret": 5,
+    "arg0_sorted": [
+     0,
+     0,
+     1,
+     3,
+     4
+    ]
+   }
+  }
+ ]
+}

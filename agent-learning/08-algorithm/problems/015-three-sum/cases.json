@@ -1,0 +1,89 @@
+{
+ "tests": [
+  {
+   "fn": "threeSum",
+   "name": "基本",
+   "mode": "unordered",
+   "args": [
+    [
+     -1,
+     0,
+     1,
+     2,
+     -1,
+     -4
+    ]
+   ],
+   "expect": [
+    [
+     -1,
+     0,
+     1
+    ],
+    [
+     -1,
+     -1,
+     2
+    ]
+   ]
+  },
+  {
+   "fn": "threeSum",
+   "name": "无解",
+   "mode": "unordered",
+   "args": [
+    [
+     0,
+     1,
+     1
+    ]
+   ],
+   "expect": []
+  },
+  {
+   "fn": "threeSum",
+   "name": "全零",
+   "mode": "unordered",
+   "args": [
+    [
+     0,
+     0,
+     0
+    ]
+   ],
+   "expect": [
+    [
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "fn": "threeSum",
+   "name": "混合",
+   "mode": "unordered",
+   "args": [
+    [
+     -2,
+     0,
+     1,
+     1,
+     2
+    ]
+   ],
+   "expect": [
+    [
+     -2,
+     0,
+     2
+    ],
+    [
+     -2,
+     1,
+     1
+    ]
+   ]
+  }
+ ]
+}

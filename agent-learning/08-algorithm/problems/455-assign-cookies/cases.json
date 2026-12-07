@@ -1,0 +1,71 @@
+{
+ "tests": [
+  {
+   "fn": "findContentChildren",
+   "mode": "eq",
+   "name": "基本",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "expect": 1
+  },
+  {
+   "fn": "findContentChildren",
+   "mode": "eq",
+   "name": "够分",
+   "args": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "expect": 2
+  },
+  {
+   "fn": "findContentChildren",
+   "mode": "eq",
+   "name": "没饼干",
+   "args": [
+    [
+     1,
+     2
+    ],
+    []
+   ],
+   "expect": 0
+  },
+  {
+   "fn": "findContentChildren",
+   "mode": "eq",
+   "name": "大块",
+   "args": [
+    [
+     10,
+     9,
+     8,
+     7
+    ],
+    [
+     5,
+     6,
+     7,
+     8
+    ]
+   ],
+   "expect": 2
+  }
+ ]
+}

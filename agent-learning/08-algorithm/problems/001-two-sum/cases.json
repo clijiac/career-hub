@@ -1,0 +1,72 @@
+{
+ "tests": [
+  {
+   "fn": "twoSum",
+   "name": "基本",
+   "mode": "twosum",
+   "args": [
+    [
+     2,
+     7,
+     11,
+     15
+    ],
+    9
+   ]
+  },
+  {
+   "fn": "twoSum",
+   "name": "中间",
+   "mode": "twosum",
+   "args": [
+    [
+     3,
+     2,
+     4
+    ],
+    6
+   ]
+  },
+  {
+   "fn": "twoSum",
+   "name": "同值",
+   "mode": "twosum",
+   "args": [
+    [
+     3,
+     3
+    ],
+    6
+   ]
+  },
+  {
+   "fn": "twoSum",
+   "name": "含零",
+   "mode": "twosum",
+   "args": [
+    [
+     0,
+     4,
+     3,
+     0
+    ],
+    0
+   ]
+  },
+  {
+   "fn": "twoSum",
+   "name": "负和",
+   "mode": "twosum",
+   "args": [
+    [
+     -1,
+     -2,
+     -3,
+     -4,
+     -5
+    ],
+    -8
+   ]
+  }
+ ]
+}

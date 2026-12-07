@@ -1,0 +1,58 @@
+{
+ "tests": [
+  {
+   "fn": "isValid",
+   "mode": "eq",
+   "name": "全对",
+   "args": [
+    "()[]{}"
+   ],
+   "expect": true
+  },
+  {
+   "fn": "isValid",
+   "mode": "eq",
+   "name": "嵌套",
+   "args": [
+    "{[]}"
+   ],
+   "expect": true
+  },
+  {
+   "fn": "isValid",
+   "mode": "eq",
+   "name": "交叉",
+   "args": [
+    "([)]"
+   ],
+   "expect": false
+  },
+  {
+   "fn": "isValid",
+   "mode": "eq",
+   "name": "单左",
+   "args": [
+    "("
+   ],
+   "expect": false
+  },
+  {
+   "fn": "isValid",
+   "mode": "eq",
+   "name": "单右",
+   "args": [
+    ")"
+   ],
+   "expect": false
+  },
+  {
+   "fn": "isValid",
+   "mode": "eq",
+   "name": "空",
+   "args": [
+    ""
+   ],
+   "expect": true
+  }
+ ]
+}

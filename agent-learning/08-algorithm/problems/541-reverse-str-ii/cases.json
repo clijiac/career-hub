@@ -1,0 +1,44 @@
+{
+ "tests": [
+  {
+   "fn": "reverseStr",
+   "mode": "eq",
+   "name": "基本",
+   "args": [
+    "abcdefg",
+    2
+   ],
+   "expect": "bacdfeg"
+  },
+  {
+   "fn": "reverseStr",
+   "mode": "eq",
+   "name": "k=1",
+   "args": [
+    "abcd",
+    1
+   ],
+   "expect": "abcd"
+  },
+  {
+   "fn": "reverseStr",
+   "mode": "eq",
+   "name": "k大",
+   "args": [
+    "abc",
+    4
+   ],
+   "expect": "cba"
+  },
+  {
+   "fn": "reverseStr",
+   "mode": "eq",
+   "name": "整段",
+   "args": [
+    "abcdefgh",
+    8
+   ],
+   "expect": "hgfedcba"
+  }
+ ]
+}

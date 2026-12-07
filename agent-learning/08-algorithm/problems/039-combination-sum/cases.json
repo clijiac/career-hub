@@ -1,0 +1,71 @@
+{
+ "tests": [
+  {
+   "fn": "combinationSum",
+   "name": "基本",
+   "mode": "unordered",
+   "args": [
+    [
+     2,
+     3,
+     6,
+     7
+    ],
+    7
+   ],
+   "expect": [
+    [
+     2,
+     2,
+     3
+    ],
+    [
+     7
+    ]
+   ]
+  },
+  {
+   "fn": "combinationSum",
+   "name": "重复用",
+   "mode": "unordered",
+   "args": [
+    [
+     2,
+     3,
+     5
+    ],
+    8
+   ],
+   "expect": [
+    [
+     2,
+     2,
+     2,
+     2
+    ],
+    [
+     2,
+     3,
+     3
+    ],
+    [
+     3,
+     5
+    ]
+   ]
+  },
+  {
+   "fn": "combinationSum",
+   "name": "无解",
+   "mode": "unordered",
+   "args": [
+    [
+     5,
+     10
+    ],
+    3
+   ],
+   "expect": []
+  }
+ ]
+}

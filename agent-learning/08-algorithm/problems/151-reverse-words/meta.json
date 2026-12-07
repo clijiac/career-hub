@@ -1,0 +1,16 @@
+{
+  "id": "151-reverse-words",
+  "title": "151. 反转字符串中的单词",
+  "lc": 151,
+  "difficulty": "M",
+  "chapter": "04 字符串",
+  "fn": "reverseWords",
+  "url": "https://leetcode.cn/problems/reverse-words/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "反转单词顺序，去掉多余空格（首尾/词间多个空格归一为一个）。\n\n```\n输入: \"  hello world  \" → 输出: \"world hello\"\n```",
+  "solution": "/03-materials/repos/leetcode-master/problems/0151.%E7%BF%BB%E8%BD%AC%E5%AD%97%E7%AC%A6%E4%B8%B2%E9%87%8C%E7%9A%84%E5%8D%95%E8%AF%8D.md"
+}

@@ -1,0 +1,83 @@
+# ===== 依赖 / 构建产物 =====
+node_modules/
+study-hub/web/node_modules/
+study-hub/web/dist/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pydeps/
+.screenshots/
+.playwright-mcp/
+
+# ===== 生成物 =====
+out/
+study-hub/site/*
+!study-hub/site/assets/
+!study-hub/site/assets/site.js
+!study-hub/site/assets/vendor/
+study-hub/site/assets/app.css
+agent-learning/site/
+
+# ===== 本地数据 / 密钥 =====
+study-hub/data/
+study-hub/logs/
+study-hub/tools/node.exe
+study-hub/shots/
+study-hub/config.local.json
+*.env
+secrets*.json
+
+# ===== 个人简历与求职材料 =====
+resume.json
+resume.yaml
+resume.html
+argument/
+upwork-profile.md
+/*.yml
+/*.yaml
+hc.html
+hc_api.json
+zoho*
+st.json
+nul
+*.eml
+*.code-workspace
+AGENTS.md
+
+# ===== 学习笔记/资料（本仓库只保留代码）=====
+agent-learning/00-original-post/
+agent-learning/01-resource-index.md
+agent-learning/02-notes/
+agent-learning/03-materials/
+agent-learning/05-tracking/
+agent-learning/06-quiz/
+agent-learning/07-cheatsheets/
+agent-learning/09-general/
+agent-learning/10-english/
+agent-learning/11-interview/
+agent-learning/12-devops/
+agent-learning/LEARNING-FLOW.md
+agent-learning/README.md
+agent-learning/modules.meta.json
+agent-learning/topics.json
+scripts/_*.py
+
+# ===== 外部参考库 =====
+refs/
+data/
+
+# ===== 媒体 / 文档 / 脚本垃圾 =====
+*.mp4
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+*.xlsx
+*.epub
+/*.cmd
+*.log
+Thumbs.db
+.DS_Store

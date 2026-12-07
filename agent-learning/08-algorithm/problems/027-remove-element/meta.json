@@ -1,0 +1,16 @@
+{
+  "id": "027-remove-element",
+  "title": "27. 移除元素",
+  "lc": 27,
+  "difficulty": "E",
+  "chapter": "01 数组与二分",
+  "fn": "removeElement",
+  "url": "https://leetcode.cn/problems/remove-element/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "原地移除 `nums` 中等于 `val` 的元素，返回剩余个数 k；前 k 项即为结果（顺序可变）。\n\n```\n输入: nums = [3,2,2,3], val = 3 → 输出: 2, nums = [2,2,_,_]\n```",
+  "solution": "/03-materials/repos/leetcode-master/problems/0027.%E7%A7%BB%E9%99%A4%E5%85%83%E7%B4%A0.md"
+}

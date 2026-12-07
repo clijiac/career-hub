@@ -1,0 +1,49 @@
+{
+ "tests": [
+  {
+   "fn": "minCostClimbingStairs",
+   "mode": "eq",
+   "name": "基本",
+   "args": [
+    [
+     10,
+     15,
+     20
+    ]
+   ],
+   "expect": 15
+  },
+  {
+   "fn": "minCostClimbingStairs",
+   "mode": "eq",
+   "name": "长梯",
+   "args": [
+    [
+     1,
+     100,
+     1,
+     1,
+     1,
+     100,
+     1,
+     1,
+     100,
+     1
+    ]
+   ],
+   "expect": 6
+  },
+  {
+   "fn": "minCostClimbingStairs",
+   "mode": "eq",
+   "name": "两阶",
+   "args": [
+    [
+     5,
+     10
+    ]
+   ],
+   "expect": 5
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "jsonresume-theme-architects-en",
+  "version": "1.0.0",
+  "description": "English wrapper theme for jsonresume-theme-architects-portfolio: education-before-experience reorder, wechat contact, summary line breaks",
+  "type": "module",
+  "main": "./index.js",
+  "exports": "./index.js",
+  "dependencies": {
+    "jsonresume-theme-architects-portfolio": "^1.1.9"
+  }
+}

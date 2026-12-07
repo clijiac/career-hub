@@ -1,0 +1,76 @@
+{
+ "tests": [
+  {
+   "fn": "sortedSquares",
+   "mode": "eq",
+   "name": "基本",
+   "args": [
+    [
+     -4,
+     -1,
+     0,
+     3,
+     10
+    ]
+   ],
+   "expect": [
+    0,
+    1,
+    9,
+    16,
+    100
+   ]
+  },
+  {
+   "fn": "sortedSquares",
+   "mode": "eq",
+   "name": "全负",
+   "args": [
+    [
+     -7,
+     -3,
+     2,
+     3,
+     11
+    ]
+   ],
+   "expect": [
+    4,
+    9,
+    9,
+    49,
+    121
+   ]
+  },
+  {
+   "fn": "sortedSquares",
+   "mode": "eq",
+   "name": "全正",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "expect": [
+    1,
+    4,
+    9
+   ]
+  },
+  {
+   "fn": "sortedSquares",
+   "mode": "eq",
+   "name": "单",
+   "args": [
+    [
+     -5
+    ]
+   ],
+   "expect": [
+    25
+   ]
+  }
+ ]
+}

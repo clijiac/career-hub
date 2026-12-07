@@ -1,0 +1,61 @@
+{
+ "tests": [
+  {
+   "fn": "maxProfit",
+   "mode": "eq",
+   "name": "基本",
+   "args": [
+    [
+     7,
+     1,
+     5,
+     3,
+     6,
+     4
+    ]
+   ],
+   "expect": 7
+  },
+  {
+   "fn": "maxProfit",
+   "mode": "eq",
+   "name": "递增",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "expect": 4
+  },
+  {
+   "fn": "maxProfit",
+   "mode": "eq",
+   "name": "递减",
+   "args": [
+    [
+     7,
+     6,
+     4,
+     3,
+     1
+    ]
+   ],
+   "expect": 0
+  },
+  {
+   "fn": "maxProfit",
+   "mode": "eq",
+   "name": "单",
+   "args": [
+    [
+     1
+    ]
+   ],
+   "expect": 0
+  }
+ ]
+}

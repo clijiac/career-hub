@@ -1,0 +1,17 @@
+{
+  "id": "062-unique-paths",
+  "title": "62. 不同路径",
+  "lc": 62,
+  "difficulty": "M",
+  "chapter": "10 动态规划",
+  "fn": "uniquePaths",
+  "url": "https://leetcode.cn/problems/unique-paths/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "m×n 网格，从左上到右下每次只能向右/下，共有多少条路径。\n\n```\nuniquePaths(3,7) → 28    uniquePaths(3,2) → 3\n```",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0062.%E4%B8%8D%E5%90%8C%E8%B7%AF%E5%BE%84.md"
+}

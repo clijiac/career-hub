@@ -1,0 +1,16 @@
+{
+  "id": "028-strstr",
+  "title": "28. 找出字符串中第一个匹配项的下标",
+  "lc": 28,
+  "difficulty": "E",
+  "chapter": "04 字符串",
+  "fn": "strStr",
+  "url": "https://leetcode.cn/problems/strstr/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "返回 `needle` 在 `haystack` 中首次出现的下标，不存在返回 -1。\n\n```\nstrStr(\"sadbutsad\",\"sad\") → 0    strStr(\"leetcode\",\"leeto\") → -1\n```\n\n（面试追问 O(n+m) 时再上 KMP）",
+  "solution": "/03-materials/repos/leetcode-master/problems/0028.%E5%AE%9E%E7%8E%B0strStr.md"
+}

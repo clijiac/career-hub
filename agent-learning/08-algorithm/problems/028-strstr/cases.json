@@ -1,0 +1,44 @@
+{
+ "tests": [
+  {
+   "fn": "strStr",
+   "mode": "eq",
+   "name": "开头",
+   "args": [
+    "sadbutsad",
+    "sad"
+   ],
+   "expect": 0
+  },
+  {
+   "fn": "strStr",
+   "mode": "eq",
+   "name": "不存在",
+   "args": [
+    "leetcode",
+    "leeto"
+   ],
+   "expect": -1
+  },
+  {
+   "fn": "strStr",
+   "mode": "eq",
+   "name": "中间",
+   "args": [
+    "hello",
+    "ll"
+   ],
+   "expect": 2
+  },
+  {
+   "fn": "strStr",
+   "mode": "eq",
+   "name": "同串",
+   "args": [
+    "abc",
+    "abc"
+   ],
+   "expect": 0
+  }
+ ]
+}

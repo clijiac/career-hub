@@ -1,0 +1,20 @@
+{
+  "scripts": {
+    "build": "js-yaml resume.yaml > resume.json",
+    "preview": "npm run build && resumed render resume.json -t jsonresume-theme-architects-zh -o resume.html && start resume.html",
+    "pdf": "npm run build && node scripts/export-pdf.mjs"
+  },
+  "dependencies": {
+    "jsonresume-theme-architects-en": "file:themes/jsonresume-theme-architects-en",
+    "jsonresume-theme-architects-portfolio": "^1.1.9",
+    "jsonresume-theme-architects-zh": "file:themes/jsonresume-theme-architects-zh",
+    "jsonresume-theme-even": "^0.27.0",
+    "mermaid": "^10.9.8",
+    "puppeteer-core": "^25.17.0",
+    "resumed": "^7.1.0"
+  },
+  "devDependencies": {
+    "js-yaml": "^4.3.2",
+    "puppeteer": "^24.43.1"
+  }
+}

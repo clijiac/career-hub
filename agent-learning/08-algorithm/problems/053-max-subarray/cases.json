@@ -1,0 +1,60 @@
+{
+ "tests": [
+  {
+   "fn": "maxSubArray",
+   "mode": "eq",
+   "name": "基本",
+   "args": [
+    [
+     -2,
+     1,
+     -3,
+     4,
+     -1,
+     2,
+     1,
+     -5,
+     4
+    ]
+   ],
+   "expect": 6
+  },
+  {
+   "fn": "maxSubArray",
+   "mode": "eq",
+   "name": "全负",
+   "args": [
+    [
+     -3,
+     -1,
+     -2
+    ]
+   ],
+   "expect": -1
+  },
+  {
+   "fn": "maxSubArray",
+   "mode": "eq",
+   "name": "单",
+   "args": [
+    [
+     5
+    ]
+   ],
+   "expect": 5
+  },
+  {
+   "fn": "maxSubArray",
+   "mode": "eq",
+   "name": "全正",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "expect": 6
+  }
+ ]
+}

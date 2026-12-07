@@ -1,0 +1,64 @@
+{
+ "tests": [
+  {
+   "fn": "maxArea",
+   "mode": "eq",
+   "name": "基本",
+   "args": [
+    [
+     1,
+     8,
+     6,
+     2,
+     5,
+     4,
+     8,
+     3,
+     7
+    ]
+   ],
+   "expect": 49
+  },
+  {
+   "fn": "maxArea",
+   "mode": "eq",
+   "name": "两根",
+   "args": [
+    [
+     1,
+     1
+    ]
+   ],
+   "expect": 1
+  },
+  {
+   "fn": "maxArea",
+   "mode": "eq",
+   "name": "递增",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "expect": 6
+  },
+  {
+   "fn": "maxArea",
+   "mode": "eq",
+   "name": "相同",
+   "args": [
+    [
+     4,
+     4,
+     4,
+     4
+    ]
+   ],
+   "expect": 12
+  }
+ ]
+}

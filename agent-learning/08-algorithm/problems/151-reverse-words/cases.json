@@ -1,0 +1,31 @@
+{
+ "tests": [
+  {
+   "fn": "reverseWords",
+   "mode": "eq",
+   "name": "基本",
+   "args": [
+    "  hello world  "
+   ],
+   "expect": "world hello"
+  },
+  {
+   "fn": "reverseWords",
+   "mode": "eq",
+   "name": "三词",
+   "args": [
+    "the sky is blue"
+   ],
+   "expect": "blue is sky the"
+  },
+  {
+   "fn": "reverseWords",
+   "mode": "eq",
+   "name": "单词",
+   "args": [
+    "hello"
+   ],
+   "expect": "hello"
+  }
+ ]
+}

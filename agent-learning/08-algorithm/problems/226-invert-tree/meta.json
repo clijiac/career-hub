@@ -1,0 +1,17 @@
+{
+  "id": "226-invert-tree",
+  "title": "226. 翻转二叉树",
+  "lc": 226,
+  "difficulty": "E",
+  "chapter": "07 二叉树",
+  "fn": "invertTree",
+  "url": "https://leetcode.cn/problems/invert-tree/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "翻转二叉树（每个节点左右互换），返回根。",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0226.%E7%BF%BB%E8%BD%AC%E4%BA%8C%E5%8F%89%E6%A0%91.md"
+}

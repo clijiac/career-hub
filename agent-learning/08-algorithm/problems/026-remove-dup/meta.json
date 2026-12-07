@@ -1,0 +1,15 @@
+{
+  "id": "026-remove-dup",
+  "title": "26. 删除有序数组中的重复项",
+  "lc": 26,
+  "difficulty": "E",
+  "chapter": "05 双指针",
+  "fn": "removeDuplicates",
+  "url": "https://leetcode.cn/problems/remove-dup/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "原地删除有序数组中的重复项，返回唯一元素个数 k；前 k 项须按序。\n\n```\n输入: [0,0,1,1,1,2,2,3,3,4] → 返回 5, 前 5 项 = [0,1,2,3,4]\n```"
+}

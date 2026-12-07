@@ -1,0 +1,56 @@
+{
+ "tests": [
+  {
+   "fn": "rob",
+   "mode": "eq",
+   "name": "基本",
+   "args": [
+    [
+     1,
+     2,
+     3,
+     1
+    ]
+   ],
+   "expect": 4
+  },
+  {
+   "fn": "rob",
+   "mode": "eq",
+   "name": "间隔",
+   "args": [
+    [
+     2,
+     7,
+     9,
+     3,
+     1
+    ]
+   ],
+   "expect": 12
+  },
+  {
+   "fn": "rob",
+   "mode": "eq",
+   "name": "两家",
+   "args": [
+    [
+     1,
+     8
+    ]
+   ],
+   "expect": 8
+  },
+  {
+   "fn": "rob",
+   "mode": "eq",
+   "name": "单",
+   "args": [
+    [
+     5
+    ]
+   ],
+   "expect": 5
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "tests": [
+  {
+   "fn": "moveZeroes",
+   "name": "基本",
+   "mode": "inplace",
+   "args": [
+    [
+     0,
+     1,
+     0,
+     3,
+     12
+    ]
+   ],
+   "expect": {
+    "arg0": [
+     1,
+     3,
+     12,
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "fn": "moveZeroes",
+   "name": "无零",
+   "mode": "inplace",
+   "args": [
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   "expect": {
+    "arg0": [
+     1,
+     2,
+     3
+    ]
+   }
+  },
+  {
+   "fn": "moveZeroes",
+   "name": "全零",
+   "mode": "inplace",
+   "args": [
+    [
+     0,
+     0
+    ]
+   ],
+   "expect": {
+    "arg0": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "fn": "moveZeroes",
+   "name": "单零",
+   "mode": "inplace",
+   "args": [
+    [
+     0
+    ]
+   ],
+   "expect": {
+    "arg0": [
+     0
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "150-eval-rpn",
+  "title": "150. 逆波兰表达式求值",
+  "lc": 150,
+  "difficulty": "M",
+  "chapter": "06 栈与队列",
+  "fn": "evalRPN",
+  "url": "https://leetcode.cn/problems/eval-rpn/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "计算逆波兰表达式。运算符 `+ - * /`，除法**向零取整**。\n\n```\n输入: [\"2\",\"1\",\"+\",\"3\",\"*\"] → 输出: 9   ((2+1)*3)\n```",
+  "solution": "/03-materials/repos/leetcode-master/problems/0150.%E9%80%86%E6%B3%A2%E5%85%B0%E8%A1%A8%E8%BE%BE%E5%BC%8F%E6%B1%82%E5%80%BC.md"
+}

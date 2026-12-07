@@ -1,0 +1,17 @@
+{
+  "id": "141-linked-list-cycle",
+  "title": "141. 环形链表",
+  "lc": 141,
+  "difficulty": "E",
+  "chapter": "02 链表",
+  "fn": "hasCycle",
+  "url": "https://leetcode.cn/problems/linked-list-cycle/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "判断链表中是否有环，返回 true/false。\n\n测试用 `l2n(vals, pos)` 构造，`pos` 为尾节点回接的下标（-1 无环）。",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0141.%E7%8E%AF%E5%BD%A2%E9%93%BE%E8%A1%A8.md"
+}

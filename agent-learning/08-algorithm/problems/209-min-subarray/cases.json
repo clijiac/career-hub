@@ -1,0 +1,64 @@
+{
+ "tests": [
+  {
+   "fn": "minSubArrayLen",
+   "mode": "eq",
+   "name": "基本",
+   "args": [
+    7,
+    [
+     2,
+     3,
+     1,
+     2,
+     4,
+     3
+    ]
+   ],
+   "expect": 2
+  },
+  {
+   "fn": "minSubArrayLen",
+   "mode": "eq",
+   "name": "不存在",
+   "args": [
+    4,
+    [
+     1,
+     1,
+     1,
+     1
+    ]
+   ],
+   "expect": 0
+  },
+  {
+   "fn": "minSubArrayLen",
+   "mode": "eq",
+   "name": "整段",
+   "args": [
+    15,
+    [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   ],
+   "expect": 5
+  },
+  {
+   "fn": "minSubArrayLen",
+   "mode": "eq",
+   "name": "单元素",
+   "args": [
+    3,
+    [
+     5
+    ]
+   ],
+   "expect": 1
+  }
+ ]
+}

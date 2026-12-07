@@ -1,0 +1,84 @@
+{
+ "tests": [
+  {
+   "fn": "canFinish",
+   "mode": "eq",
+   "name": "可完成",
+   "args": [
+    2,
+    [
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "expect": true
+  },
+  {
+   "fn": "canFinish",
+   "mode": "eq",
+   "name": "环",
+   "args": [
+    2,
+    [
+     [
+      1,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ]
+   ],
+   "expect": false
+  },
+  {
+   "fn": "canFinish",
+   "mode": "eq",
+   "name": "链",
+   "args": [
+    4,
+    [
+     [
+      1,
+      0
+     ],
+     [
+      2,
+      1
+     ],
+     [
+      3,
+      2
+     ]
+    ]
+   ],
+   "expect": true
+  },
+  {
+   "fn": "canFinish",
+   "mode": "eq",
+   "name": "大环",
+   "args": [
+    3,
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      2
+     ],
+     [
+      2,
+      0
+     ]
+    ]
+   ],
+   "expect": false
+  }
+ ]
+}

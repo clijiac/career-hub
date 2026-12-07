@@ -1,0 +1,16 @@
+{
+  "id": "122-stock2",
+  "title": "122. 买卖股票的最佳时机 II",
+  "lc": 122,
+  "difficulty": "M",
+  "chapter": "09 贪心",
+  "fn": "maxProfit",
+  "url": "https://leetcode.cn/problems/stock2/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "可多次买卖（同一时间至多持一股），求最大利润。\n\n```\n输入: [7,1,5,3,6,4] → 输出: 7  (1买5卖 + 3买6卖)\n```\n\n贪心：收集所有上坡段的差值。",
+  "solution": "/03-materials/repos/leetcode-master/problems/0122.%E4%B9%B0%E5%8D%96%E8%82%A1%E7%A5%A8%E7%9A%84%E6%9C%80%E4%BD%B3%E6%97%B6%E6%9C%BAII%EF%BC%88%E5%8A%A8%E6%80%81%E8%A7%84%E5%88%92%EF%BC%89.md"
+}

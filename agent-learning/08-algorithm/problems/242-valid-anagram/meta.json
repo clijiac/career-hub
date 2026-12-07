@@ -1,0 +1,16 @@
+{
+  "id": "242-valid-anagram",
+  "title": "242. 有效的字母异位词",
+  "lc": 242,
+  "difficulty": "E",
+  "chapter": "03 哈希表",
+  "fn": "isAnagram",
+  "url": "https://leetcode.cn/problems/valid-anagram/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "判断 `t` 是否为 `s` 的字母异位词（字符种类和频次都相同）。\n\n```\nisAnagram(\"anagram\",\"nagaram\") → true    isAnagram(\"rat\",\"car\") → false\n```",
+  "solution": "/03-materials/repos/leetcode-master/problems/0242.%E6%9C%89%E6%95%88%E7%9A%84%E5%AD%97%E6%AF%8D%E5%BC%82%E4%BD%8D%E8%AF%8D.md"
+}

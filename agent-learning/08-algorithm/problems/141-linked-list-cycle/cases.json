@@ -1,0 +1,78 @@
+{
+ "tests": [
+  {
+   "fn": "hasCycle",
+   "mode": "eq",
+   "name": "有环",
+   "args": [
+    {
+     "$list": [
+      3,
+      2,
+      0,
+      -4
+     ],
+     "$pos": 1
+    }
+   ],
+   "expect": true
+  },
+  {
+   "fn": "hasCycle",
+   "mode": "eq",
+   "name": "环头",
+   "args": [
+    {
+     "$list": [
+      1,
+      2
+     ],
+     "$pos": 0
+    }
+   ],
+   "expect": true
+  },
+  {
+   "fn": "hasCycle",
+   "mode": "eq",
+   "name": "无环",
+   "args": [
+    {
+     "$list": [
+      1,
+      2,
+      3
+     ]
+    }
+   ],
+   "expect": false
+  },
+  {
+   "fn": "hasCycle",
+   "mode": "eq",
+   "name": "自环",
+   "args": [
+    {
+     "$list": [
+      1
+     ],
+     "$pos": 0
+    }
+   ],
+   "expect": true
+  },
+  {
+   "fn": "hasCycle",
+   "mode": "eq",
+   "name": "单点",
+   "args": [
+    {
+     "$list": [
+      1
+     ]
+    }
+   ],
+   "expect": false
+  }
+ ]
+}

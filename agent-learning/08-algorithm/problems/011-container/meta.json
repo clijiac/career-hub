@@ -1,0 +1,16 @@
+{
+  "id": "011-container",
+  "title": "11. 盛最多水的容器",
+  "lc": 11,
+  "difficulty": "M",
+  "chapter": "05 双指针",
+  "fn": "maxArea",
+  "url": "https://leetcode.cn/problems/container/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "选两条竖线与 x 轴构成容器，使盛水最多，返回最大水量。\n\n```\n输入: [1,8,6,2,5,4,8,3,7] → 输出: 49\n```\n\n对撞双指针：每次移动较矮的那根。",
+  "hot": true
+}

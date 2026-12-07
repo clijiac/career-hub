@@ -1,0 +1,57 @@
+{
+ "tests": [
+  {
+   "fn": "canJump",
+   "mode": "eq",
+   "name": "可达",
+   "args": [
+    [
+     2,
+     3,
+     1,
+     1,
+     4
+    ]
+   ],
+   "expect": true
+  },
+  {
+   "fn": "canJump",
+   "mode": "eq",
+   "name": "卡住",
+   "args": [
+    [
+     3,
+     2,
+     1,
+     0,
+     4
+    ]
+   ],
+   "expect": false
+  },
+  {
+   "fn": "canJump",
+   "mode": "eq",
+   "name": "单",
+   "args": [
+    [
+     0
+    ]
+   ],
+   "expect": true
+  },
+  {
+   "fn": "canJump",
+   "mode": "eq",
+   "name": "起步零",
+   "args": [
+    [
+     0,
+     1
+    ]
+   ],
+   "expect": false
+  }
+ ]
+}

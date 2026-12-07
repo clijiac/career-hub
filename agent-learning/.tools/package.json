@@ -1,0 +1,10 @@
+{
+  "name": "agent-learning-tools",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Node deps for agent-learning tooling (mermaid validator, headless checks). Not part of the site build.",
+  "dependencies": {
+    "mermaid": "10.9.3",
+    "puppeteer-core": "23.11.1"
+  }
+}

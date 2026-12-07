@@ -1,0 +1,17 @@
+{
+  "id": "300-lis",
+  "title": "300. 最长递增子序列",
+  "lc": 300,
+  "difficulty": "M",
+  "chapter": "10 动态规划",
+  "fn": "lengthOfLIS",
+  "url": "https://leetcode.cn/problems/lis/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "返回最长**严格递增**子序列长度（不要求连续）。\n\n```\n输入: [10,9,2,5,3,7,101,18] → 4  ([2,3,7,101] 或 [2,5,7,18])\n```",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0300.%E6%9C%80%E9%95%BF%E4%B8%8A%E5%8D%87%E5%AD%90%E5%BA%8F%E5%88%97.md"
+}

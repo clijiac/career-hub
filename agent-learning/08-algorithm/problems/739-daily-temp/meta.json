@@ -1,0 +1,17 @@
+{
+  "id": "739-daily-temp",
+  "title": "739. 每日温度",
+  "lc": 739,
+  "difficulty": "M",
+  "chapter": "11 单调栈与图论",
+  "fn": "dailyTemperatures",
+  "url": "https://leetcode.cn/problems/daily-temp/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "对每一天，求还要等几天才有更高温，没有则为 0。\n\n```\n输入: [73,74,75,71,69,72,76,73] → 输出: [1,1,4,2,1,1,0,0]\n```\n\n单调递减栈。",
+  "hot": true,
+  "solution": "/03-materials/repos/leetcode-master/problems/0739.%E6%AF%8F%E6%97%A5%E6%B8%A9%E5%BA%A6.md"
+}

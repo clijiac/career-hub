@@ -1,0 +1,16 @@
+{
+  "id": "977-sorted-squares",
+  "title": "977. 有序数组的平方",
+  "lc": 977,
+  "difficulty": "E",
+  "chapter": "01 数组与二分",
+  "fn": "sortedSquares",
+  "url": "https://leetcode.cn/problems/sorted-squares/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "给定**非递减**数组 `nums`（含负数），返回每个元素平方后的非递减数组。\n\n```\n输入: [-4,-1,0,3,10] → 输出: [0,1,9,16,100]\n```\n\n对撞双指针：大平方只可能在两端。",
+  "solution": "/03-materials/repos/leetcode-master/problems/0977.%E6%9C%89%E5%BA%8F%E6%95%B0%E7%BB%84%E7%9A%84%E5%B9%B3%E6%96%B9.md"
+}

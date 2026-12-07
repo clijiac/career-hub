@@ -1,0 +1,2 @@
+{"id":"t1","input":"读取 a.txt 并告诉我内容","expected_outcome":{"contains":["file A"]},"expected_tools":["read_file"]}
+{"id":"t2","input":"列出目录里有什么文件","expected_outcome":{"contains":["a.txt"]},"expected_tools":["list_dir"]}

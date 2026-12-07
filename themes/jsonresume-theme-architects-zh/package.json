@@ -1,0 +1,11 @@
+{
+  "name": "jsonresume-theme-architects-zh",
+  "version": "1.0.0",
+  "description": "jsonresume-theme-architects-portfolio 的中文本地化包装主题",
+  "type": "module",
+  "main": "./index.js",
+  "exports": "./index.js",
+  "dependencies": {
+    "jsonresume-theme-architects-portfolio": "^1.1.9"
+  }
+}

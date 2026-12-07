@@ -1,0 +1,16 @@
+{
+  "id": "1047-remove-adjacent",
+  "title": "1047. 删除字符串中的所有相邻重复项",
+  "lc": 1047,
+  "difficulty": "E",
+  "chapter": "06 栈与队列",
+  "fn": "removeDuplicates",
+  "url": "https://leetcode.cn/problems/remove-adjacent/",
+  "langs": [
+    "python",
+    "javascript",
+    "typescript"
+  ],
+  "statement": "反复删除相邻的两个相同字母，返回最终结果。\n\n```\n输入: \"abbaca\" → 输出: \"ca\"  （bb 消 → aaca → aa 消 → ca）\n```",
+  "solution": "/03-materials/repos/leetcode-master/problems/1047.%E5%88%A0%E9%99%A4%E5%AD%97%E7%AC%A6%E4%B8%B2%E4%B8%AD%E7%9A%84%E6%89%80%E6%9C%89%E7%9B%B8%E9%82%BB%E9%87%8D%E5%A4%8D%E9%A1%B9.md"
+}
